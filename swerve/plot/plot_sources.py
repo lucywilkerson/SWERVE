@@ -2,6 +2,13 @@
 
 For each data source, a horizontal bar is plotted for every time window with available data.
 INTERMAGNET is shown as a continuous bar spanning the full date range.
+Right-hand labels show source_country from each source's info.json.
+Missing or empty country codes are logged and shown as blank labels.
+sort_type selects 'alphabetical' (default) or 'location' (continent, country, source).
+Missing location values sort last within their group.
+Global sources appear at the end when sorting by location.
+Location sorting brackets consecutive sources from the same country under one label.
+North American country groups are ordered 'CAN', 'USA, CAN', 'USA', then 'MEX'.
 
 Availability windows are determined by reading the 'original' time from cached
 pkl files in data_processed. If no processed cache exists for a event-partition source, 
@@ -20,6 +27,7 @@ import glob
 import json
 import pickle
 import datetime
+import itertools
 
 import numpy
 import pandas
@@ -29,6 +37,7 @@ from swerve import config, plt_config
 from swerve.util.source_catalog import ANNUAL_SOURCES, CONTINUOUS_SOURCES, EVENT_PARTITIONED_SOURCES, source_kind, source_partitions
 
 reparse = False # If True, rescan processed data files even if availability cache exists.
+sort_type = 'location' # 'alphabetical' or 'location' (continent, country, source)
 min_width = datetime.timedelta(days=10)  # Min width for visibility of short availability windows in datetime days
 # If min_width = None, defaults to 0.001 of the total plot range.
 
@@ -208,9 +217,42 @@ def availability(data_sources):
   return windows
 
 
-def plot_availability(windows, add_events=None, min_width=None):
+def plot_availability(windows, add_events=None, min_width=None, sort_type='alphabetical'):
   import matplotlib.dates as mdates
+  if sort_type not in ('alphabetical', 'location'):
+    raise ValueError("sort_type must be 'alphabetical' or 'location'.")
   sources = sorted(windows, key=str.lower)
+  countries = {}
+  continents = {}
+  for source in sources:
+    info_file = os.path.join(CONFIG['dirs']['original'], source.lower(), 'info.json')
+    with open(info_file, encoding='utf-8') as f:
+      info = json.load(f)
+    country = info.get('source_country')
+    if country is None or country == '':
+      log_warning(f"  No source_country in '{info_file}'; leaving country label blank.")
+      country = ''
+    elif not isinstance(country, str):
+      raise ValueError(f"Invalid source_country in '{info_file}': expected a string or null.")
+    countries[source] = country
+    if sort_type == 'location':
+      continent = info.get('source_continent')
+      if continent is None or continent == '':
+        log_warning(f"  No source_continent in '{info_file}'; sorting source after regional continents.")
+        continent = ''
+      elif not isinstance(continent, str):
+        raise ValueError(f"Invalid source_continent in '{info_file}': expected a string or null.")
+      continents[source] = continent
+
+  if sort_type == 'location':
+    north_america_country_order = {'CAN': 0, 'CAN, USA': 1, 'USA': 2}
+    sources.sort(key=lambda source: (
+      continents[source].lower() == 'global',
+      not bool(continents[source]), continents[source].lower(),
+      (north_america_country_order.get(countries[source], 3)
+       if continents[source].upper() == 'NA' else 0),
+      not bool(countries[source]), countries[source].lower(), source.lower()
+    ))
 
   all_times = [
     datetime.datetime.fromisoformat(window[key])
@@ -244,12 +286,13 @@ def plot_availability(windows, add_events=None, min_width=None):
           linewidth=1
       )
       ax.text(
-        event_date+datetime.timedelta(days=30),
+        event_date-datetime.timedelta(days=30),
           -0.7, 
           event['label'], 
           color=event.get('color', 'm'), 
           rotation=0, 
           verticalalignment='top',
+          horizontalalignment='right', 
           fontsize=12
       )
 
@@ -274,10 +317,39 @@ def plot_availability(windows, add_events=None, min_width=None):
   left_ax.set_yticks(range(len(sources)))
   left_ax.set_yticklabels(sources)
   left_ax.tick_params(axis='y', which='both', length=0)
-  left_ax.set_ylim(len(sources) - 0.5, -0.5) # First source alphabetically at top
+  left_ax.set_ylim(len(sources) - 0.5, -0.5) # First sorted source at top
   left_ax.spines['right'].set_visible(False)
   right_ax.spines['left'].set_visible(False)
   right_ax.tick_params(axis='y', which='both', left=False, labelleft=False)
+  country_ax = right_ax.secondary_yaxis('right')
+  country_ticks = list(range(len(sources)))
+  country_labels = [countries[source] for source in sources]
+  if sort_type == 'location':
+    country_ticks = []
+    country_labels = []
+    for country, rows in itertools.groupby(
+        enumerate(sources), key=lambda row: countries[row[1]]
+    ):
+      indices = [row[0] for row in rows]
+      first, last = indices[0], indices[-1]
+      country_ticks.append((first + last)/2)
+      country_labels.append(country)
+      if country and first != last:
+        right_ax.plot(
+          [.99, 1, 1, .99],
+          [first - 0.35, first - 0.35, last + 0.35, last + 0.35],
+          transform=right_ax.get_yaxis_transform(),
+          color='k', linewidth=0.8, clip_on=False, scalex=False, scaley=False
+        )
+    country_ax.tick_params(axis='y')
+  country_ax.set_yticks(country_ticks)
+  country_ax.set_yticklabels([
+    ',\n'.join(part.strip() for part in country.split(','))
+    for country in country_labels
+  ])
+  country_ax.tick_params(axis='y', which='both', length=0)
+  for spine in country_ax.spines.values():
+    spine.set_visible(False)
   for ax in axes:
     for spine in ax.spines.values():
       spine.set_visible(False)
@@ -325,4 +397,4 @@ if __name__ == '__main__':
   data_sources = _select_sources()
   log(f"Data sources: {', '.join(data_sources)}")
   windows = availability(data_sources)
-  plot_availability(windows, add_events=main_events.values(), min_width=min_width)
+  plot_availability(windows, add_events=main_events.values(), min_width=min_width, sort_type=sort_type)
