@@ -67,30 +67,27 @@ def filter(data, start, stop, logger=None):
     if np.all((-low_signal_threshold <= data_series) & (data_series <= low_signal_threshold)):
         errors.append(f"Low signal: all GIC values within +/- {low_signal_threshold} A")
 
-    # Removing noisy sites before storm (std before > 1/noise_threshold * std after)
+    # Removing noisy sites before/after storm (std before/after > 1/noise_threshold * std during)
     storm_start = parse_datetime(start)
-    time_diff = storm_start - data_df.index[0]
-    if time_diff < timedelta(hours=1):
-        logger.warning("Storm start time is less than 1 hr before the first data point. Cannot check for pre-storm noise.")
+    start_time_diff = storm_start - data_df.index[0]
+    storm_stop = parse_datetime(stop)
+    stop_time_diff = data_df.index[-1] - storm_stop
+    if start_time_diff < timedelta(hours=1) and stop_time_diff < timedelta(hours=1):
+        logger.warning("Storm start time is less than 1 hr before the first data point and storm stop time is less than 1 hr before the last data point. Cannot check for pre-storm noise.")
     else:
         noise_threshold = gic_filter_kwargs['noise_threshold']
-        try:
-            pre_mask = (data_df.index >= data_df.index[0]) & (data_df.index < start)
-            post_mask = (data_df.index >= storm_start) & (data_df.index < stop)
-        except Exception:
-            # Fallback: use POSIX seconds if storm_start is a numeric timestamp
-            time_secs = np.array([t.timestamp() for t in data_df.index])
-            ss = float(storm_start)
-            pre_mask = (time_secs >= ss - 2*3600) & (time_secs < ss)
-            post_mask = (time_secs >= ss) & (time_secs < ss + 2*3600)
-        std_pre = float(np.nanstd(data_df['data'][pre_mask].to_numpy()))
-        std_post = float(np.nanstd(data_df['data'][post_mask].to_numpy()))
+        outside_mask = (data_df.index < storm_start) | (data_df.index > storm_stop)
+        during_mask = (data_df.index >= storm_start) & (data_df.index <= storm_stop)
+        std_outside = float(np.nanstd(data_df['data'][outside_mask].to_numpy()))
+        std_during = float(np.nanstd(data_df['data'][during_mask].to_numpy()))
         # if std_pre > 1/noise_threshold * std_post then flag as noisy before storm
-        if std_post == 0.0:
-            if std_pre > 0.0:
-                errors.append("Excessive pre-storm noise: nonzero std before while std after is zero")
-        elif noise_threshold*std_pre > std_post:
-                errors.append(f"Excessive pre-storm noise: std before ({std_pre:.4f} A) > 1/{noise_threshold} * std after ({std_post:.4f} A)")
+        if std_during == 0.0:
+            if std_outside > 0.0:
+                errors.append("Excessive noise: nonzero std before/after while std during is zero")
+        elif noise_threshold*std_outside > std_during:
+                errors.append(f"Excessive noise: std before/after ({std_outside:.4f} A) > 1/{noise_threshold} * std during ({std_during:.4f} A)")
+                # If excessive noise and cutoff already flagged, remove cutoff from error since it is likely caused by noise
+                errors = [error for error in errors if 'cut off' not in error]
 
     # Removing any sites with dt >= max_cadence [s] or with gap in data >= max_gap [s]
     from swerve import subset
