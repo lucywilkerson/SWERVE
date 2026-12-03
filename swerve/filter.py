@@ -20,7 +20,7 @@ def filter(data, start, stop, logger=None):
                         'baseline_buffer': 1, # [A]
                         'spike_threshold': 40, # [A]
                         'median_window': 20, # [number of points]
-                        'noise_threshold': 4, # [unitless]
+                        'noise_threshold': 3, # [unitless]
                         'max_cadence': 60, # [s]
                         'max_gap': 600, # [s]
                         'max_const': 300 # [s]
