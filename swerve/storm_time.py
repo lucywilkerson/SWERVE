@@ -49,8 +49,8 @@ def storm_time(event, test=False):
         half_min_dst_time = df['Time'].iloc[-1]
 
     # Make times timezone naive for consistency
-    max_dst_time = max_dst_time.replace(tzinfo=None)
-    half_min_dst_time = half_min_dst_time.replace(tzinfo=None)
+    max_dst_time = max_dst_time.replace(tzinfo=None) - timedelta(minutes=30)
+    half_min_dst_time = half_min_dst_time.replace(tzinfo=None) - timedelta(minutes=30)
 
     if test:
         #plotting for testing:
@@ -62,11 +62,11 @@ def storm_time(event, test=False):
         plt.axvline(max_dst_time, color='m', linestyle='--', label='Automated data limits')
         plt.axvline(datetime.strptime(events[event]['data_limits'][0], '%Y-%m-%dT%H:%M'), color='c', linestyle=':', label='Manual data limits')
         diff = datetime.strptime(events[event]['data_limits'][0], '%Y-%m-%dT%H:%M') - max_dst_time
-        plt.scatter([], [], facecolors='none', edgecolors='none', label=f'Difference in start: {diff.total_seconds()/3600:.2f} hours')
+        plt.scatter([], [], facecolors='none', edgecolors='none', label=f'Difference in start: {diff.total_seconds()/3600:.0f} hr')
         plt.axvline(half_min_dst_time, color='m', linestyle='--')
         plt.axvline(datetime.strptime(events[event]['data_limits'][1], '%Y-%m-%dT%H:%M'), color='c', linestyle=':')
         diff = datetime.strptime(events[event]['data_limits'][1], '%Y-%m-%dT%H:%M') - half_min_dst_time
-        plt.scatter([], [], facecolors='none', edgecolors='none', label=f'Difference in end: {diff.total_seconds()/3600:.2f} hours')
+        plt.scatter([], [], facecolors='none', edgecolors='none', label=f'Difference in stop: {diff.total_seconds()/3600:.0f} hr')
         plt.grid()
         plt.legend()
         plt.ylabel('Dst [nT]')
@@ -81,24 +81,25 @@ def storm_time(event, test=False):
 
     return [max_dst_time, half_min_dst_time]
 
-if test:
+if __name__ == "__main__":
+    test = True
     import json
     import os
-    with open(os.path.join(os.path.dirname(__file__), '..', 'swerve', 'config_nerc.json'), 'r') as f:
+    with open(os.path.join(os.path.dirname(__file__), '..', 'misc', 'config_nerc.json'), 'r') as f:
         events_config = json.load(f)
     events = events_config
     start_diffs = []
-    end_diffs = []
+    stop_diffs = []
     from datetime import datetime, timezone, timedelta
     for event in events.keys():
         max_dst_time, half_min_dst_time = storm_time(event, test=test)
         start_diff = datetime.strptime(events[event]['data_limits'][0], '%Y-%m-%dT%H:%M') - max_dst_time
         start_diffs.append(start_diff)
-        end_diff = datetime.strptime(events[event]['data_limits'][1], '%Y-%m-%dT%H:%M') - half_min_dst_time
-        end_diffs.append(end_diff)
+        stop_diff = datetime.strptime(events[event]['data_limits'][1], '%Y-%m-%dT%H:%M') - half_min_dst_time
+        stop_diffs.append(stop_diff)
     mean_diff = sum(start_diffs, timedelta(0)) / len(start_diffs)
     print(f'mean difference between data_limits[0] and max_dst_time: {mean_diff.total_seconds()/3600:.2f} hours')
-    mean_diff = sum(end_diffs, timedelta(0)) / len(end_diffs)
+    mean_diff = sum(stop_diffs, timedelta(0)) / len(stop_diffs)
     print(f'mean difference between data_limits[1] and half_min_dst_time: {mean_diff.total_seconds()/3600:.2f} hours')
     # histogram of diffs
     import matplotlib.pyplot as plt
@@ -107,10 +108,10 @@ if test:
     diff_hours = [diff.total_seconds() / 3600 for diff in start_diffs]
     hour_bins = range(int(min(diff_hours)), int(max(diff_hours)) + 2)
     plt.hist(diff_hours, bins=hour_bins, color='c', edgecolor='c', alpha=0.6, label='start times')
-    diff_hours = [diff.total_seconds() / 3600 for diff in end_diffs]
+    diff_hours = [diff.total_seconds() / 3600 for diff in stop_diffs]
     hour_bins = range(int(min(diff_hours)), int(max(diff_hours)) + 2)
-    plt.hist(diff_hours, bins=hour_bins, color='y', edgecolor='y', alpha=0.6, label='end times')
-    plt.xlabel('Difference [hours]')
+    plt.hist(diff_hours, bins=hour_bins, color='y', edgecolor='y', alpha=0.6, label='stop times')
+    plt.xlabel('Difference (manual-automated) [hr]')
     plt.ylabel('Count')
     plt.legend()
     plt.grid()
