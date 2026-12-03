@@ -35,6 +35,9 @@ def site_plot(sid, event, data, data_types=None, logger=None, show_plots=False):
     )
     return
 
+  import matplotlib
+  if not show_plots:
+    matplotlib.use('Agg')
   from matplotlib import pyplot as plt
   from swerve import config, savefig, savefig_paper
 
