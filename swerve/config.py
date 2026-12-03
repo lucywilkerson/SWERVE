@@ -61,6 +61,7 @@ def config(dirs_only=False): #TODO: dirs_only option
 
   config_dict =  {
       'event': event_dict, # Dict of event info
+      'resample': conf.get('resample', None), # Averaging interval (e.g., 60s); default null 
       'event_request': event_request,
       'logger': utilrsw.logger,
       'logger_kwargs': {
