@@ -66,7 +66,16 @@ for sid, event in sids_only:
 
     # Delete data, only keep errors if add_errors is True.
     if add_errors:
-      data[event][sid] = {k: v for k, v in data[event][sid].items() if k == 'errors'}
+      data[event][sid] = {
+        data_type: {
+          data_class: {
+            data_source: {k: v for k, v in source_data.items() if k == 'automated_error'}
+            for data_source, source_data in data_sources.items()
+          }
+          for data_class, data_sources in data_classes.items()
+        }
+        for data_type, data_classes in data[event][sid].items()
+      }
     else:
       data[event][sid] = {}
 
