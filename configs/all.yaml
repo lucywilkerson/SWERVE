@@ -2,6 +2,8 @@ event: 'all'
 
 exclude_errors: null # If specified, excludes sites with known data issues ('all', 'manual', 'automated', or null)
 
+resample: 60s # Averaging interval (e.g., 60s); null keeps native timestamps and only trims (no padding).
+
 summary_table: False # If True, creates a summary table of site statistics and metrics
 
 filter_kwargs: # for filter.py, maybe set per event? (filter.yaml with defaults)

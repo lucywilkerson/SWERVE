@@ -1,6 +1,6 @@
 run_config_name: nerc # for saving info files/logs
 
-event: ['2026-01-19', '2026-03-20'] 
+event: ['2025-11-12', '2024-10-10'] 
 # No start/stop time needed for NERC, preset in config.py
 
 data_source: ['NERC'] # If specified, only return sites with this data source (e.g., TVA, NERC, SWMF)
@@ -11,6 +11,8 @@ data_class: ['measured'] # If specified, only return sites with this data class 
 
 exclude_errors: null # If specified, excludes sites with known data issues ('all', 'manual', 'automated', or null)
 
+resample: null # Averaging interval (e.g., 60s); null keeps native timestamps and only trims (no padding).
+
 summary_table: False # If True, creates a summary table of site statistics and metrics
 
 filter_kwargs: # for filter.py, maybe set per event? (filter.yaml with defaults)
@@ -19,7 +21,7 @@ filter_kwargs: # for filter.py, maybe set per event? (filter.yaml with defaults)
   baseline_buffer: 1 # [A]
   spike_threshold: 40 # [A]
   median_window: 20 # [number of points]
-  noise_threshold: 4 # [unitless]
+  noise_threshold: 3 # [unitless]
   max_cadence: 60 # [s]
   max_gap: 600 # [s]
   max_const: 300 # [s]
