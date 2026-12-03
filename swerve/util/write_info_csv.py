@@ -215,6 +215,12 @@ def write_info_csv():
                             next(rows)
                             for row in rows:
                                 site_id = row[0]
+                                if data_source == 'Marsal2025':
+                                    sid_name, sid_type = site_id.strip().split()
+                                    sid_suffix = {'line': 'LIN', 'ref': 'REF'}[sid_type]
+                                    sid_dir = os.path.join(event_dir, sid_name, f'{sid_name}_{sid_suffix}')
+                                    if not os.path.isdir(sid_dir):
+                                        continue
                                 if site_id.startswith(tuple(event_sids)):
                                     lat_val, _ = row[1].strip().split()
                                     geo_lat = float(lat_val[:2]) + float(lat_val[2:]) / 60.0
