@@ -56,11 +56,35 @@ def filter(data, start, stop, logger=None):
     data_series = data_df['data']
 
     # Removing any sites with all negative or all positive values
-    # TODO: figure out how to deal w sites w abs GIC that's been detrended so not all pos anymore
     if np.all(data_series >= 0):
         errors.append("All GIC values are positive")
     if np.all(data_series <= 0):
         errors.append("All GIC values are negative")
+    if np.all(data_series == 0):
+        errors = []
+        errors.append("All GIC values are zero")
+    # Require more than three flat excursions within 0.1 A of the same bound.
+    roundoff = np.finfo(float).eps * max(1.0, abs(median_val))
+    values = data_series.to_numpy()
+    for bound, message in (
+        (data_series.min(), "Negative plot values cut off"),
+        (data_series.max(), "Positive plot values cut off"),
+    ):
+        near_bound = np.isclose(values, bound, atol=0.1 + roundoff, rtol=0)
+        edges = np.flatnonzero(np.diff(np.r_[False, near_bound, False]))
+        excursion_count = 0
+        for start_idx, end_idx in zip(edges[::2], edges[1::2]):
+            if (end_idx - start_idx >= 3
+                    and start_idx > 0 and end_idx < len(values)
+                    and np.isfinite(values[start_idx - 1]) and np.isfinite(values[end_idx])):
+                excursion_count += 1
+                if excursion_count > 3:
+                    errors.append(message)
+                    break
+    # Don't remove timeseries that have both positive and negative flags.
+    if 'Negative plot values cut off' in errors and 'Positive plot values cut off' in errors:
+        errors = [error for error in errors if 'cut off' not in error]
+
 
     # Removing sites with low signal (all values within +/- low_signal_threshold [A])
     low_signal_threshold = gic_filter_kwargs['low_signal_threshold']
