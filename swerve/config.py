@@ -98,17 +98,6 @@ def config(dirs_only=False): #TODO: dirs_only option
         'processed': os.path.join(data_dir, 'data_processed'),
       },
       'files': {
-          'mage': {
-              'bcwind': os.path.join(data_dir, 'data_original', 'imf_data', 'bcwind.h5')
-          },
-          'swmf': {
-            'bcwind': os.path.join(data_dir, 'data_original', 'imf_data', 'Dean_IMF.txt')
-          },
-          'bor': {
-            'sim_file': os.path.join(data_dir, 'data_original', 'bor', '2024-05-10', 'gic', 'gic_mean_df_1.csv')
-          },
-          'cc': os.path.join(data_dir, '_results', 'cc.pkl'),
-          'all': os.path.join(data_dir, 'data_processed', 'all.pkl'),
           'events_dict': os.path.join(info_dir, 'events_dict.json'),
           'info': os.path.join(info_dir, 'info.csv'),
           'info_json': os.path.join(info_dir, 'info.json'),
