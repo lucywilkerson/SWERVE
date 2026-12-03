@@ -1,4 +1,5 @@
 def site_stats(sid, data, data_types=None, logger=None):
+  """Skip empty series and comparisons with incompatible sampling."""
 
   import utilrsw
 
@@ -23,6 +24,13 @@ def site_stats(sid, data, data_types=None, logger=None):
         if 'modified' in data[data_type][data_class][data_source]:
           if 'error' not in data[data_type][data_class][data_source]['modified']:
             data_modified = data[data_type][data_class][data_source]['modified']['data']
+            if len(data_modified) == 0:
+              data[data_type][data_class][data_source]['modified'].pop('stats', None)
+              logger.warning(
+                f"  Skipping stats for '{sid}/{data_type}/{data_class}/{data_source}': "
+                "no samples in modified data within the event window."
+              )
+              continue
             data_time = data[data_type][data_class][data_source]['original']['time']
             stats = _stats(data_modified, data_time, logger)
 
@@ -43,7 +51,8 @@ def site_stats(sid, data, data_types=None, logger=None):
           msg = f"  Skipping stats for {data_type} due to error in measured modified data."
           logger.warning(msg)
           continue
-        data_measured = data[data_type]['measured'][data_source_measured]['modified']['data']
+        measured_modified = data[data_type]['measured'][data_source_measured]['modified']
+        data_measured = measured_modified['data']
 
       for data_source_calculated in data[data_type]['calculated'].keys(): # e.g., TVA, Bor, NERC, SWMF, OpenGGCM
         if 'modified' in data[data_type]['calculated'][data_source_calculated]:
@@ -51,7 +60,16 @@ def site_stats(sid, data, data_types=None, logger=None):
             logger.warning(f"  Skipping stats for {data_type} due to error in calculated modified data.")
             continue
 
-        data_calculated = data[data_type]['calculated'][data_source_calculated]['modified']['data']
+        calculated_modified = data[data_type]['calculated'][data_source_calculated]['modified']
+        calculated_modified.pop('metrics', None)
+        skip_reason = _comparison_skip_reason(measured_modified, calculated_modified)
+        if skip_reason is not None:
+          logger.warning(
+            f"  Skipping comparison statistics for '{sid}/{data_type}/"
+            f"{data_source_calculated}' vs. '{data_source_measured}' due to {skip_reason}."
+          )
+          continue
+        data_calculated = calculated_modified['data']
         metrics = _metrics(data_measured, data_calculated, logger)
 
         key = f"{data_type}/calculated/{data_source_calculated}"
@@ -62,6 +80,22 @@ def site_stats(sid, data, data_types=None, logger=None):
         logger.info(f"\n{utilrsw.format_dict(metrics, indent=4)}")
 
   return all_stats
+
+def _comparison_skip_reason(measured, calculated):
+  import numpy as np
+  from swerve import cadence
+
+  measured_cadence = cadence(measured['time'])
+  calculated_cadence = cadence(calculated['time'])
+  if (measured_cadence.size == 0 or calculated_cadence.size == 0
+      or np.any(measured_cadence <= np.timedelta64(0, 'ns'))
+      or np.any(calculated_cadence <= np.timedelta64(0, 'ns'))):
+    return "insufficient or invalid sampling information"
+  if not np.array_equal(measured_cadence, calculated_cadence):
+    return "mismatched sampling rates"
+  if len(measured['data']) != len(calculated['data']):
+    return "mismatched time-series lengths"
+  return None
 
 def _stats(data_meas, time_original, logger):
   import numpy as np
