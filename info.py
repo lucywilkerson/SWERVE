@@ -125,114 +125,139 @@ def add_geomag(info_df, events):
   info_df['alpha'] = alpha
 
 # Code for Bor simulation sites
-def add_sim_site(info_df, sim_file, update_csv=False):
+def add_sim_site(info_df, data_dir, update_csv=False):
 
   """
-  Assumes dirs 'tva' and 'nerc' exist in the same directory as sim_file.
+  Reads data_original/bor/<event>/gic under data_dir for events in info_df.
+  Assumes dirs 'tva' and 'nerc' exist beside each event's simulation file.
+  Skips simulation associations without a measured site in the current table.
   """
-  if not os.path.exists(sim_file):
-    logger.warning(f"Simulation file {sim_file} does not exist. Skipping add_sim_site.")
+  has_sim_sites = (info_df['data_source'].isin(['TVA', 'NERC']) & (info_df['data_class'] == 'measured')).any()
+  if not has_sim_sites:
+    logger.info("Skipping add_sim_site: no measured TVA or NERC sites to match with Bor simulations.")
     return
-  
+
   # add new column based on the nearest simulation site
   def add_nearest_sim_site(info_df, output_df, data_source=['tva', 'nerc']):
     #info_df['nearest_sim_site'] = -1
     for site_type in data_source:
-      for site in output_df[f'{site_type}_site'].unique():
-        df = output_df[output_df[f'{site_type}_site'] == site]
+      for (event, site), df in output_df.groupby(['event', f'{site_type}_site']):
         if not df.empty and f'{site_type}_dist' in df.columns:
           min_dist_row = df.loc[df[f'{site_type}_dist'].idxmin()]
         else:
           continue
 
-        mask = (info_df['data_source'] == 'Bor') & (info_df['site_id'] == min_dist_row[f'{site_type}_site'])
+        mask = (info_df['data_source'] == 'Bor') & (info_df['site_id'] == site) & (info_df['event'] == event)
         info_df.loc[mask, 'nearest_sim_site'] = int(min_dist_row['sim_site'])
 
   logger.info("Adding Bor simulation sites to extended info_df")
 
-  sim_dir = os.path.dirname(sim_file)
-
-  logger.info(f"  Reading: {sim_file}")
-  site_df = pd.read_csv(sim_file)
-
   no_bor_df = info_df[info_df['data_source'] != 'Bor']
-  meas_df = no_bor_df[no_bor_df['data_class'] == 'measured']
-
-  # Find associated TVA/NERC sites for all simulation sites
   output_data = []
-  for site in site_df['sub_id'].unique():
-    tva_df = None
-    nerc_df = None
-    tva_site = None
-    tva_site_original = None
-    nerc_site = None
+  for event, event_df in no_bor_df.groupby('event'):
+    meas_df = event_df[(event_df['data_class'] == 'measured') & event_df['data_source'].isin(['TVA', 'NERC'])]
+    if meas_df.empty:
+      continue
 
-    tva_fname = os.path.join(sim_dir, 'tva', f'site_{site}.csv')
-    if os.path.exists(tva_fname):
-      tva_df = pd.read_csv(tva_fname)
-      tva_site_original = tva_df['site_1_device'][0]
-      tva_site = tva_site_original
-      if tva_site == 'Widows Creek 2':
-        tva_site = 'Widows Creek'
-      if tva_site == 'Paradise':
-        tva_site = 'Paradise 3'
+    sim_dir = os.path.join(data_dir, 'data_original', 'bor', event, 'gic')
+    sim_file = os.path.join(sim_dir, 'gic_mean_df_1.csv')
+    if not os.path.exists(sim_file):
+      logger.warning(f"Simulation file {sim_file} does not exist. Skipping add_sim_site for event {event}.")
+      continue
 
-    nerc_fname = os.path.join(sim_dir, 'nerc', f'site_{site}.csv')
-    if os.path.exists(nerc_fname):
-      nerc_df = pd.read_csv(nerc_fname)
-      nerc_site = f'{nerc_df["site_1_device"][0]}'
+    logger.info(f"  Reading: {sim_file}")
+    site_df = pd.read_csv(sim_file)
 
+    # Find associated TVA/NERC sites for this event's simulation sites.
+    for site in site_df['sub_id'].unique():
+      tva_df = None
+      nerc_df = None
+      tva_site = None
+      tva_site_original = None
+      nerc_site = None
 
-    if tva_df is not None or nerc_df is not None:
-      sim_lat = None
-      sim_lon = None
-      tva_lat = None
-      tva_lon = None
-      tva_dist = None
-      nerc_lat = None
-      nerc_lon = None
-      nerc_dist = None
+      tva_fname = os.path.join(sim_dir, 'tva', f'site_{site}.csv')
+      if os.path.exists(tva_fname):
+        tva_df = pd.read_csv(tva_fname)
+        tva_site_original = tva_df['site_1_device'][0]
+        tva_site = tva_site_original
+        if tva_site == 'Widows Creek 2':
+          tva_site = 'Widows Creek'
+        if tva_site == 'Paradise':
+          tva_site = 'Paradise 3'
 
-      if tva_df is not None:
-        sim_lat = tva_df['sub lat'][0]
-        sim_lon = tva_df['sub lon'][0]
-        tva_match = meas_df.loc[meas_df['site_id'] == tva_site]
-        if tva_match.empty and tva_site != tva_site_original:
-          tva_match = meas_df.loc[meas_df['site_id'] == tva_site_original]
-        tva_lat = tva_match['geo_lat'].values[0]
-        tva_lon = tva_match['geo_lon'].values[0]
-        tva_dist = tva_df['site_1_Distance'][0]
+      nerc_fname = os.path.join(sim_dir, 'nerc', f'site_{site}.csv')
+      if os.path.exists(nerc_fname):
+        nerc_df = pd.read_csv(nerc_fname)
+        nerc_site = f'{nerc_df["site_1_device"][0]}'
 
-      if nerc_df is not None:
-        if sim_lat is None:  # If not already set by TVA
-          sim_lat = nerc_df['sub lat'][0]
-          sim_lon = nerc_df['sub lon'][0]
-        nerc_lat = meas_df.loc[meas_df['site_id'] == nerc_site, 'geo_lat'].values[0]
-        nerc_lon = meas_df.loc[meas_df['site_id'] == nerc_site, 'geo_lon'].values[0]
-        nerc_dist = nerc_df['site_1_Distance'][0]
+      if tva_df is not None or nerc_df is not None:
+        sim_lat = None
+        sim_lon = None
+        tva_lat = None
+        tva_lon = None
+        tva_dist = None
+        nerc_lat = None
+        nerc_lon = None
+        nerc_dist = None
 
-      output_data.append({
-        'sim_site': site,
-        'sim_lat': sim_lat,
-        'sim_lon': sim_lon,
-        'tva_site': tva_site,
-        'tva_lat': tva_lat,
-        'tva_lon': tva_lon,
-        'tva_dist': tva_dist,
-        'nerc_site': nerc_site,
-        'nerc_lat': nerc_lat,
-        'nerc_lon': nerc_lon,
-        'nerc_dist': nerc_dist
-      })
+        if tva_df is not None:
+          sim_lat = tva_df['sub lat'][0]
+          sim_lon = tva_df['sub lon'][0]
+          tva_match = meas_df.loc[(meas_df['data_source'] == 'TVA') & (meas_df['site_id'] == tva_site)]
+          if tva_match.empty and tva_site != tva_site_original:
+            tva_match = meas_df.loc[(meas_df['data_source'] == 'TVA') & (meas_df['site_id'] == tva_site_original)]
+          if tva_match.empty:
+            logger.debug(f"Skipping Bor simulation {site} TVA association: {tva_site} is not in the measured sites for {event}.")
+            tva_site = None
+          else:
+            tva_lat = tva_match['geo_lat'].values[0]
+            tva_lon = tva_match['geo_lon'].values[0]
+            tva_dist = tva_df['site_1_Distance'][0]
+
+        if nerc_df is not None:
+          if sim_lat is None:
+            sim_lat = nerc_df['sub lat'][0]
+            sim_lon = nerc_df['sub lon'][0]
+          nerc_match = meas_df.loc[(meas_df['data_source'] == 'NERC') & (meas_df['site_id'] == nerc_site)]
+          if nerc_match.empty:
+            logger.debug(f"Skipping Bor simulation {site} NERC association: {nerc_site} is not in the measured sites for {event}.")
+            nerc_site = None
+          else:
+            nerc_lat = nerc_match['geo_lat'].values[0]
+            nerc_lon = nerc_match['geo_lon'].values[0]
+            nerc_dist = nerc_df['site_1_Distance'][0]
+
+        if tva_site is None and nerc_site is None:
+          continue
+
+        output_data.append({
+          'event': event,
+          'sim_site': site,
+          'sim_lat': sim_lat,
+          'sim_lon': sim_lon,
+          'tva_site': tva_site,
+          'tva_lat': tva_lat,
+          'tva_lon': tva_lon,
+          'tva_dist': tva_dist,
+          'nerc_site': nerc_site,
+          'nerc_lat': nerc_lat,
+          'nerc_lon': nerc_lon,
+          'nerc_dist': nerc_dist
+        })
+
+  if not output_data:
+    logger.info("Skipping add_sim_site: no Bor simulation associations match the current measured sites.")
+    return
 
   output_df = pd.DataFrame(output_data)
+  logger.info(f"Matched {len(output_df)} Bor simulation sites to the current measured sites.")
 
   if update_csv: # Add Bor sites to info.csv
     # adding Bor simulation sites to info.csv
     def add_info(info_df, output_df, data_source=['tva','nerc']):
       for site_type in data_source:
-        for site in output_df[f'{site_type}_site'].unique():
-          df = output_df[output_df[f'{site_type}_site']==site]
+        for (event, site), df in output_df.groupby(['event', f'{site_type}_site']):
           if not df.empty and f'{site_type}_dist' in df.columns:
             min_dist_row = df.loc[df[f'{site_type}_dist'].idxmin()]
           else:
@@ -240,6 +265,7 @@ def add_sim_site(info_df, sim_file, update_csv=False):
 
           new_row = pd.DataFrame([{
             'site_id': min_dist_row[f'{site_type}_site'],
+            'event': event,
             'geo_lat': min_dist_row[f'{site_type}_lat'],
             'geo_lon': min_dist_row[f'{site_type}_lon'],
             'data_type': 'GIC',
@@ -693,11 +719,11 @@ if not os.path.exists(CONFIG['files']['info']):
 
 # Read info.csv
 logger.info(f"Reading {CONFIG['files']['info']}")
-info_df = pd.read_csv(CONFIG['files']['info'], dtype={'event': str})
+info_df = pd.read_csv(CONFIG['files']['info'], dtype={'site_id': str, 'event': str})
 
 add_beta(info_df, CONFIG['files']['beta'], beta_site='OTT')
 add_geomag(info_df, CONFIG['event'])
-add_sim_site(info_df, CONFIG['files']['bor']['sim_file'], update_csv=False)
+add_sim_site(info_df, CONFIG['dirs']['data'], update_csv=False)
 add_voltage(info_df, CONFIG['files']['shape']['transmission_lines'])
 info_df = add_power_pool(info_df, CONFIG['files']['nerc_gdf'])
 #TODO: skip add_power_pool for sites outside US - no power pool info
