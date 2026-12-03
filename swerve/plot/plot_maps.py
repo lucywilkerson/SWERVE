@@ -48,8 +48,8 @@ def add_features(ax, state):
 def add_symbols(ax, df, transform, markersize, add_key=False):
 
     default_symbols = {
-            ('DMM', 'measured'): ('o', 'c', 'c'),
-            ('GIC', 'measured'): ('.', 'k', 'k'),
+            ('DMM', 'measured'): ('o', 'g', 'g'),
+            ('GIC', 'measured'): ('.', 'deepskyblue', 'deepskyblue'),
             ('B', 'measured'): ('^', 'violet', 'violet'),
             ('DMM', 'calculated'): ('^', 'r', 'none'),
             ('GIC', 'calculated'): ('^', 'k', 'none'),
@@ -57,6 +57,7 @@ def add_symbols(ax, df, transform, markersize, add_key=False):
         }
 
     plotted_symbols = {}
+    site_counts = {}
     for row in df.itertuples():
         # Select the symbol
         data_key = (row.data_type, row.data_class)
@@ -73,8 +74,9 @@ def add_symbols(ax, df, transform, markersize, add_key=False):
         legend_label = ('INTERMAGNET'
                         if (getattr(row, 'data_source', None), row.data_class)
                         == ('INTERMAGNET', 'measured')
-                        else f'{row.data_type} {row.data_class}')
+                        else f'{row.data_type}')
         plotted_symbols.setdefault(legend_label, symbol)
+        site_counts[legend_label] = site_counts.get(legend_label, 0) + 1
 
         ax.plot(row.geo_lon, row.geo_lat,
                 mfc=face, marker=marker, color=color,
@@ -86,7 +88,7 @@ def add_symbols(ax, df, transform, markersize, add_key=False):
         legend_elements = [
             mlines.Line2D([], [], color=color, marker=marker,
                           markerfacecolor=face, markeredgecolor=color,
-                          linestyle='None', label=label)
+                          linestyle='None', label=f'{label} ({site_counts[label]} sites)')
             for label, (marker, color, face) in plotted_symbols.items()
         ]
         ax.legend(handles=legend_elements, loc='lower left', ncol=4,
@@ -184,6 +186,13 @@ def location_map(info_df, extent, markersize, out_dir, out_name, add_key=False, 
     inset_ax_eu.set_anchor('NW')
     add_features(inset_ax_eu, state=False)
     add_symbols(inset_ax_eu, info_df, transform, markersize)
+
+    for inset_ax in (inset_ax_us, inset_ax_eu):
+      west, east, south, north = inset_ax.get_extent(crs=crs)
+      ax.add_patch(patches.Rectangle(
+          (west, south), east - west, north - south,
+          fill=False, edgecolor='dimgray', linewidth=1,
+          transform=crs, zorder=1.6))
   # Save map
   savefig(out_dir, out_name, logger)
 
