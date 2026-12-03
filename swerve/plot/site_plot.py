@@ -76,6 +76,16 @@ def site_plot(sid, event, data, data_types=None, logger=None, show_plots=False):
 
     # Plot measured vs calculated data
     if 'measured' in data[data_type] and 'calculated' in data[data_type]:
+      from swerve.site_stats import _comparison_skip_reason
+      measured_source = next(iter(data[data_type]['measured']))
+      measured_modified = data[data_type]['measured'][measured_source]['modified']
+      for source, source_data in data[data_type]['calculated'].items():
+        skip_reason = _comparison_skip_reason(measured_modified, source_data['modified'])
+        if skip_reason is not None:
+          logger.warning(
+            f"  Stats not calculated for '{sid}/{data_type}/{source}' due to {skip_reason}; "
+            "adding a note to comparison time-series plots and skipping scatter plots."
+          )
       for style in ['timeseries', 'scatter']:
         if 'paper_sids' in CONFIG.keys() and sid in CONFIG['paper_sids'][data_type][style]:
           paper_dir = os.path.join(CONFIG['dirs']['paper'], 'figures', '_processed', f'{sid.lower().replace(' ', '')}')
@@ -86,7 +96,7 @@ def site_plot(sid, event, data, data_types=None, logger=None, show_plots=False):
           plots = _plot_measured_vs_calculated(data[data_type], None, sid, style=style, subplot_label=subplot_label, show_plots=show_plots)
           fname = f"_calculated_all_vs_measured_{style}"
           _save_plots(plots, fname, dir_compare, logger=logger)
-          if subplot_label != None:
+          if subplot_label != None and plots:
             fname = f"{data_type}_compare_{style}"
             savefig_paper(paper_dir, fname, logger=logger, logger_indent=4)
         if len(data[data_type]['calculated'].keys()) > 1: # if multiple calculated sources, plot all vs measured
@@ -94,7 +104,7 @@ def site_plot(sid, event, data, data_types=None, logger=None, show_plots=False):
           plots = _plot_measured_vs_calculated(data[data_type], None, sid, style=style, subplot_label=subplot_label, show_plots=show_plots)
           fname = f"_calculated_all_vs_measured_{style}"
           _save_plots(plots, fname, dir_compare, logger=logger)
-          if subplot_label != None:
+          if subplot_label != None and plots:
             fname = f"{data_type}_compare_{style}"
             savefig_paper(paper_dir, fname, logger=logger, logger_indent=4)
         for calculated_source in data[data_type]['calculated'].keys(): # e.g., TVA, NERC, SWMF, OpenGGCM
@@ -168,6 +178,8 @@ def _plot_raw(data, sid, show_plots=False):
 
 def _plot_measured_vs_calculated(data, calculated_source, sid, style='timeseries', subplot_label=None, show_plots=False):
 
+  from swerve.site_stats import _comparison_skip_reason
+
   measured_source = data['measured'].keys()
   #if len(m_keys) > 1:
   #  logger.warning(f"    Multiple measured data sources for {sid}: {measured_source}. Using the first one.")
@@ -180,6 +192,16 @@ def _plot_measured_vs_calculated(data, calculated_source, sid, style='timeseries
     calculated_sources = data['calculated'].keys()
   else:
     calculated_sources = calculated_source.split(',')
+
+  skip_reasons = {}
+  for source in calculated_sources:
+    reason = _comparison_skip_reason(measured_modified, data['calculated'][source]['modified'])
+    if reason is not None:
+      skip_reasons[source] = reason
+  if style == 'scatter':
+    calculated_sources = [source for source in calculated_sources if source not in skip_reasons]
+    if not calculated_sources:
+      return {}
 
   ylabels = []
   component_labels1 = data['measured'][measured_source]['original']['labels'].copy()
@@ -200,15 +222,19 @@ def _plot_measured_vs_calculated(data, calculated_source, sid, style='timeseries
   fit = {}
   for source in calculated_sources:
     calculated[source] = data['calculated'][source]['modified']
-    calculated_metrics[source] = data['calculated'][source]['modified']['metrics']
+    if source not in skip_reasons:
+      calculated_metrics[source] = data['calculated'][source]['modified']['metrics']
     component_labels2[source] = data['calculated'][source]['original']['labels'].copy()
     fit[source] = False
 
     for idx, label in enumerate(component_labels2[source]):
-      cc = calculated_metrics[source]['cc'][idx]
-      cc2 = f"{cc**2:.2f}"
-      pe = f"{calculated_metrics[source]['pe'][idx]:.2f}"
-      metrics = f"r$^2$ = ${cc2}$ | pe = ${pe}$"
+      if source in skip_reasons:
+        cc = float('nan')
+      else:
+        cc = calculated_metrics[source]['cc'][idx]
+        cc2 = f"{cc**2:.2f}"
+        pe = f"{calculated_metrics[source]['pe'][idx]:.2f}"
+        metrics = f"r$^2$ = ${cc2}$ | pe = ${pe}$"
       if label =='B_H': label = '$\\Delta B_H$'
 
       if style == 'timeseries':
@@ -249,7 +275,13 @@ def _plot_measured_vs_calculated(data, calculated_source, sid, style='timeseries
     'show_plots': show_plots
   }
 
-  output_figures = _plot_stack(measured_modified, calculated, **kwargs)
+  note = None
+  if style == 'timeseries' and skip_reasons:
+    note = '\n'.join(
+      f"Stats not calculated due to {reason} ({source})."
+      for source, reason in skip_reasons.items()
+    )
+  output_figures = _plot_stack(measured_modified, calculated, note=note, **kwargs)
   figures = {}
   for idx, label in enumerate(data['measured'][measured_source]['original']['labels']):
     figures[label] = output_figures[idx]
@@ -318,7 +350,7 @@ def _plot_measured_original_vs_modified(data, sid, show_plots=False):
   return figures
 
 
-def _plot_stack(data1, data2, ylabels, component_labels1, component_labels2, fit=None, suptitle=None, style='timeseries', subplot_label=None, show_plots=False):
+def _plot_stack(data1, data2, ylabels, component_labels1, component_labels2, fit=None, suptitle=None, style='timeseries', subplot_label=None, show_plots=False, note=None):
 
   from matplotlib import pyplot as plt
   import pickle
@@ -427,6 +459,11 @@ def _plot_stack(data1, data2, ylabels, component_labels1, component_labels2, fit
 
     if subplot_label != None:
       add_subplot_label(axes, subplot_label)
+
+    if note is not None:
+      bottom = 0.06 + 0.025 * note.count('\n')
+      fig.set_layout_engine('constrained', rect=(0, bottom, 1, 1 - bottom))
+      fig.text(0.5, 0.01, note, ha='center', va='bottom', fontsize=8)
 
     figures[j] = pickle.dumps(fig)
 
