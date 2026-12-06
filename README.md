@@ -3,15 +3,15 @@
 ## Overview
 This repository is part of the [ChronoStorm project](https://chronostorm.vercel.app), funded by the U.S. National Science Foundation (NSF) under grant [#2434136](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2434136). The project aims to collect and analyze perishable operational data from critical infrastructure sectors during significant space weather events, particularly during the solar maximum of Solar Cycle 25.
 
-SWERVE provides a centralized environment for validating and comparing space weather metrics for over 75 solar storms between 2003 and 2026, including magnetic field variations and geomagnetically induced currents (GICs). This repository offers validated, cross-referenced data and tools for researchers and infrastructure stakeholders interested in space weather assessment.
+SWERVE provides a centralized environment for validating and comparing space weather metrics for 65 solar storms between 2003 and 2026, including magnetic field variations and geomagnetically induced currents (GICs). This repository offers validated, cross-referenced data and tools for researchers and infrastructure stakeholders interested in space weather assessment.
 
 ## Project Background
 In May 2024, Earth experienced a series of extreme space weather events, collectively referred to as the "Gannon Storm." These events included multiple Earth-directed coronal mass ejections (CMEs), triggering intense geomagnetic storms between May 10–12, 2024. 
 
-The storm provided a rare opportunity to observe rapid fluctuations in Earth's magnetic field and to measure the resulting geoelectric fields and GICs, which pose risks to critical infrastructure, especially electrical power systems. SWERVE supports research into how different measurement and modeling approaches quantitatively compare in capturing these phenomena.
+The storm provided a rare opportunity to observe rapid fluctuations in Earth's magnetic field and to measure the resulting geoelectric fields and GICs, which pose risks to critical infrastructure, especially electrical power systems. SWERVE supports research into how different measurement and modeling approaches quantitatively compare in capturing these phenomena for 67 geomagnetic storms.
 
 ## Repository Contents
-- **Data Files**: Magnetic field data, geoelectric field estimates, and GIC measurements from various sources.
+- **Data Files**: Magnetic field data, geoelectric field estimates, and GIC measurements from various sources can be found at https://github.com/lucywilkerson/SWERVE-data.
 - **Analysis Scripts**: Code for preprocessing, analyzing, and visualizing the storm response across physical domains.
 - **Documentation**: Descriptions of data sources, validation methodology, and results from comparative analyses.
 
@@ -29,7 +29,7 @@ This work was supported by the U.S. National Science Foundation (NSF) under gran
 This grant is co-funded by the NSF GEO/AGS Space Weather Research program and the ENG/CMMI Humans, Disasters, and the Built Environment (HDBE) program.
 
 ## Data Acknowledgment
-We kindly thank the Tennessee Valley Authority (TVA) for providing data from their internal GIC estimation model, reflecting the realistic circuit configuration over the May 10- 12, 2024, period. Without TVA's support, and this perishable data, we would struggle to compare predictive metrics to this more reliable baseline. 
+We kindly thank the Tennessee Valley Authority (TVA) for providing data from their internal GIC estimation model, reflecting the realistic circuit configuration over the May 10- 12, 2024, period. Without TVA's support, and this perishable data, we would struggle to compare predictive metrics to this more reliable baseline.
 
 ## Contributors 
 - Lucy Wilkerson - Graduate Research Assistant (lwilker [ at ] gmu [ dot ] edu) 
@@ -83,10 +83,26 @@ Config file (.yaml) in the configs subdirectory is used to define:
 - data source (e.g. ['TVA','INTERMAGNET','Watari'])
 - data type (e.g. ['GIC','B','DMM']; if not defined, runs all)
 - data class (e.g. ['measured','calculated']; if not defined, runs all)
+- resample (enables the resampling of data to a given cadence if not 'null')
 - main.py keyword arguments (exclude errors, summary table, etc.)
 - filter keyword arguments (for GIC measured data filtering)
 
+
+For INTERMAGNET measured magnetic field data, use `--config intermagnet.yaml`.
+Its metadata and logs are stored in `info/intermagnet`. The Python readers are
+`read_intermagnet` and `read_intermagnet_info` (available from `swerve`).
+Existing processed caches using the former source name must be regenerated with
+`main.py` before using them with the renamed source; historical logs are unchanged.
+
+
+To map measured and calculated DMM, GIC, and B sites on six separate global maps:
+```
+python -m swerve.plot.plot_maps --config all.yaml
+```
+An explicit `--config` is required. 
+
 # HAPI
+## HAPI integration is in progress and as such not currently fully supported
 
 The HAPI interface reads cached data from `SWERVE-data/data_processed` and
 provides dataset IDs, metadata, and time series.
