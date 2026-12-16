@@ -197,6 +197,9 @@ def write_info_csv():
                                         info_list = _add_info_row(info_list, row[0], float(row[1]), float(row[2]), data_type, data_class, data_source, event)
 
             elif data_source in ['Marsal2025', 'Marsal2021']:
+                if data_source == 'Marsal2025' and 'Marsal2021' in data_sources and '2021-05-12' in events:
+                    # Skip Marsal2025 if Marsal2021 data for the same event exists to avoid duplication
+                    continue
                 for data_type in data_types:
                     if data_type == 'DMM' and 'measured' in data_classes:
                         data_class = 'measured'
