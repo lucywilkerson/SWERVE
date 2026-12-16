@@ -11,3 +11,15 @@ Traceback (most recent call last):
        ^^^^^^^^^^^^
 TypeError: argument of type 'NoneType' is not iterable
 
+[2026-11-20T15:22:35.584617Z] Uncaught exception
+Traceback (most recent call last):
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\main.py", line 54, in <module>
+    data[event][sid] = site_read(sid, event, data_types=data_types, logger=logger, reparse=reparse, add_errors=add_errors)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\read\site_read.py", line 144, in site_read
+    orig = _site_read_orig(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\read\orig_readers.py", line 522, in _site_read_orig
+    raise FileNotFoundError(f"Data directory not found: {data_path}")
+FileNotFoundError: Data directory not found: C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\marsal2025\2021-05-12\dmm\TRA\TRA_LIN
+

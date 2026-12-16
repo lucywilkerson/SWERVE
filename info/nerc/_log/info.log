@@ -232,3 +232,208 @@
 2026-10-16T04:09:07.754922Z INFO  info Wrote C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.extended.csv
 2026-10-16T04:09:07.754922Z INFO  info Preparing C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.extended.json
 2026-10-16T04:09:07.783047Z INFO  info Writing C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.extended.json
+2026-11-30T12:18:48.790619Z INFO  info    Adding sites for event 2025-09-15 from data source NERC to info.csv.
+2026-11-30T12:18:48.795065Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2025-09-15\gic\gic_monitors.csv
+2026-11-30T12:18:48.828677Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2025-09-15\mag\magnetometers.csv
+2026-11-30T12:18:48.852861Z INFO  info    Adding sites for event 2026-01-19 from data source NERC to info.csv.
+2026-11-30T12:18:48.854974Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2026-01-19\gic\gic_monitors.csv
+2026-11-30T12:18:48.885709Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2026-01-19\mag\magnetometers.csv
+2026-11-30T12:18:48.913023Z INFO  info    Adding sites for event 2024-05-10 from data source NERC to info.csv.
+2026-11-30T12:18:48.913023Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2024-05-10\gic\gic_monitors.csv
+2026-11-30T12:18:48.940385Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2024-05-10\mag\magnetometers.csv
+2026-11-30T12:18:49.045119Z INFO  info    Saving info to C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.csv
+2026-11-30T12:18:49.085194Z INFO  info Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.csv
+2026-11-30T12:19:00.574741Z INFO  info Adding interpolated OTT beta and log10 beta columns to extended info_df
+2026-11-30T12:19:00.577255Z INFO  info   Reading C:\Users\lwilker\Documents\GitHub\SWERVE-common\pulkkinen\waveforms_All.mat
+2026-11-30T12:19:02.021716Z WARN  info     Warning: Could not interpolate beta for site 10698 at (26.1,-98.1)
+2026-11-30T12:19:02.022650Z WARN  info     Warning: Could not interpolate beta for site 10513 at (26.1,-97.6)
+2026-11-30T12:19:02.022650Z WARN  info     Warning: Could not interpolate beta for site 10515 at (26.1,-97.6)
+2026-11-30T12:19:02.022650Z WARN  info     Warning: Could not interpolate beta for site 10538 at (26.3,-98.2)
+2026-11-30T12:19:02.022650Z WARN  info     Warning: Could not interpolate beta for site 10539 at (26.3,-98.2)
+2026-11-30T12:19:02.022650Z WARN  info     Warning: Could not interpolate beta for site 10548 at (26.2,-98.2)
+2026-11-30T12:19:02.022650Z WARN  info     Warning: Could not interpolate beta for site 10549 at (26.2,-98.2)
+2026-11-30T12:19:02.022650Z WARN  info     Warning: Could not interpolate beta for site 10565 at (26.1,-98.2)
+2026-11-30T12:19:02.022650Z WARN  info     Warning: Could not interpolate beta for site 10698 at (26.1,-98.1)
+2026-11-30T12:19:02.022650Z WARN  info     Warning: Could not interpolate beta for site 10513 at (26.1,-97.6)
+2026-11-30T12:19:02.022650Z WARN  info     Warning: Could not interpolate beta for site 10515 at (26.1,-97.6)
+2026-11-30T12:19:02.022650Z WARN  info     Warning: Could not interpolate beta for site 10538 at (26.3,-98.2)
+2026-11-30T12:19:02.022650Z WARN  info     Warning: Could not interpolate beta for site 10539 at (26.3,-98.2)
+2026-11-30T12:19:02.022650Z WARN  info     Warning: Could not interpolate beta for site 10548 at (26.2,-98.2)
+2026-11-30T12:19:02.022650Z WARN  info     Warning: Could not interpolate beta for site 10549 at (26.2,-98.2)
+2026-11-30T12:19:02.022650Z WARN  info     Warning: Could not interpolate beta for site 10565 at (26.1,-98.2)
+2026-11-30T12:19:02.028763Z WARN  info     Warning: Could not interpolate beta for site 10698 at (26.1,-98.1)
+2026-11-30T12:19:02.029765Z WARN  info     Warning: Could not interpolate beta for site 10513 at (26.1,-97.6)
+2026-11-30T12:19:02.031196Z WARN  info     Warning: Could not interpolate beta for site 10515 at (26.1,-97.6)
+2026-11-30T12:19:02.032258Z WARN  info     Warning: Could not interpolate beta for site 10538 at (26.3,-98.2)
+2026-11-30T12:19:02.032258Z WARN  info     Warning: Could not interpolate beta for site 10539 at (26.3,-98.2)
+2026-11-30T12:19:02.032258Z WARN  info     Warning: Could not interpolate beta for site 10548 at (26.2,-98.2)
+2026-11-30T12:19:02.032258Z WARN  info     Warning: Could not interpolate beta for site 10549 at (26.2,-98.2)
+2026-11-30T12:19:02.032258Z WARN  info     Warning: Could not interpolate beta for site 10565 at (26.1,-98.2)
+2026-11-30T12:19:02.598132Z INFO  info Adding geomagnetic coordinates and alpha to extended info_df
+2026-11-30T12:19:08.809726Z INFO  info Adding Bor simulation sites to extended info_df
+2026-11-30T12:19:08.809726Z INFO  info   Reading: C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\bor\2024-05-10\gic\gic_mean_df_1.csv
+2026-11-30T12:25:32.422756Z INFO  info    Adding sites for event 2025-09-15 from data source NERC to info.csv.
+2026-11-30T12:25:32.424771Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2025-09-15\gic\gic_monitors.csv
+2026-11-30T12:25:32.455756Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2025-09-15\mag\magnetometers.csv
+2026-11-30T12:25:32.485010Z INFO  info    Adding sites for event 2026-01-19 from data source NERC to info.csv.
+2026-11-30T12:25:32.485010Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2026-01-19\gic\gic_monitors.csv
+2026-11-30T12:25:32.514910Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2026-01-19\mag\magnetometers.csv
+2026-11-30T12:25:32.545617Z INFO  info    Adding sites for event 2024-05-10 from data source NERC to info.csv.
+2026-11-30T12:25:32.547603Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2024-05-10\gic\gic_monitors.csv
+2026-11-30T12:25:32.584057Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2024-05-10\mag\magnetometers.csv
+2026-11-30T12:25:32.691967Z INFO  info    Saving info to C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.csv
+2026-11-30T12:25:32.705069Z INFO  info Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.csv
+2026-11-30T12:25:44.801863Z INFO  info Adding interpolated OTT beta and log10 beta columns to extended info_df
+2026-11-30T12:25:44.801863Z INFO  info   Reading C:\Users\lwilker\Documents\GitHub\SWERVE-common\pulkkinen\waveforms_All.mat
+2026-11-30T12:25:46.147794Z WARN  info     Warning: Could not interpolate beta for site 10698 at (26.1,-98.1)
+2026-11-30T12:25:46.147794Z WARN  info     Warning: Could not interpolate beta for site 10513 at (26.1,-97.6)
+2026-11-30T12:25:46.147794Z WARN  info     Warning: Could not interpolate beta for site 10515 at (26.1,-97.6)
+2026-11-30T12:25:46.147794Z WARN  info     Warning: Could not interpolate beta for site 10538 at (26.3,-98.2)
+2026-11-30T12:25:46.147794Z WARN  info     Warning: Could not interpolate beta for site 10539 at (26.3,-98.2)
+2026-11-30T12:25:46.147794Z WARN  info     Warning: Could not interpolate beta for site 10548 at (26.2,-98.2)
+2026-11-30T12:25:46.147794Z WARN  info     Warning: Could not interpolate beta for site 10549 at (26.2,-98.2)
+2026-11-30T12:25:46.147794Z WARN  info     Warning: Could not interpolate beta for site 10565 at (26.1,-98.2)
+2026-11-30T12:25:46.147794Z WARN  info     Warning: Could not interpolate beta for site 10698 at (26.1,-98.1)
+2026-11-30T12:25:46.147794Z WARN  info     Warning: Could not interpolate beta for site 10513 at (26.1,-97.6)
+2026-11-30T12:25:46.147794Z WARN  info     Warning: Could not interpolate beta for site 10515 at (26.1,-97.6)
+2026-11-30T12:25:46.147794Z WARN  info     Warning: Could not interpolate beta for site 10538 at (26.3,-98.2)
+2026-11-30T12:25:46.147794Z WARN  info     Warning: Could not interpolate beta for site 10539 at (26.3,-98.2)
+2026-11-30T12:25:46.147794Z WARN  info     Warning: Could not interpolate beta for site 10548 at (26.2,-98.2)
+2026-11-30T12:25:46.156038Z WARN  info     Warning: Could not interpolate beta for site 10549 at (26.2,-98.2)
+2026-11-30T12:25:46.156038Z WARN  info     Warning: Could not interpolate beta for site 10565 at (26.1,-98.2)
+2026-11-30T12:25:46.156038Z WARN  info     Warning: Could not interpolate beta for site 10698 at (26.1,-98.1)
+2026-11-30T12:25:46.156038Z WARN  info     Warning: Could not interpolate beta for site 10513 at (26.1,-97.6)
+2026-11-30T12:25:46.156038Z WARN  info     Warning: Could not interpolate beta for site 10515 at (26.1,-97.6)
+2026-11-30T12:25:46.156038Z WARN  info     Warning: Could not interpolate beta for site 10538 at (26.3,-98.2)
+2026-11-30T12:25:46.158051Z WARN  info     Warning: Could not interpolate beta for site 10539 at (26.3,-98.2)
+2026-11-30T12:25:46.158051Z WARN  info     Warning: Could not interpolate beta for site 10548 at (26.2,-98.2)
+2026-11-30T12:25:46.158867Z WARN  info     Warning: Could not interpolate beta for site 10549 at (26.2,-98.2)
+2026-11-30T12:25:46.158867Z WARN  info     Warning: Could not interpolate beta for site 10565 at (26.1,-98.2)
+2026-11-30T12:25:47.063308Z INFO  info Adding geomagnetic coordinates and alpha to extended info_df
+2026-11-30T12:25:56.247458Z INFO  info Adding Bor simulation sites to extended info_df
+2026-11-30T12:25:56.247458Z INFO  info   Reading: C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\bor\2024-05-10\gic\gic_mean_df_1.csv
+2026-11-30T12:26:00.253153Z INFO  info Skipping add_sim_site: no Bor simulation associations match the current measured sites.
+2026-11-30T12:26:08.847095Z INFO  info Adding nearest voltage to extended info_df
+2026-11-30T12:26:21.940413Z INFO  info   Reading C:\Users\lwilker\Documents\GitHub\SWERVE-common\nerc_gdf\nerc_gdf.geojson
+2026-11-30T12:26:22.822658Z INFO  info   Writing C:\Users\lwilker\Documents\GitHub\SWERVE-common\nerc_gdf\nerc_gdf_mapped.csv
+2026-11-30T12:26:23.093095Z INFO  info Wrote C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.extended.csv
+2026-11-30T12:26:23.093095Z INFO  info Preparing C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.extended.json
+2026-11-30T12:26:23.223832Z INFO  info Writing C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.extended.json
+2026-11-30T12:36:19.904385Z INFO  info    Adding sites for event 2025-09-15 from data source NERC to info.csv.
+2026-11-30T12:36:19.904972Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2025-09-15\gic\gic_monitors.csv
+2026-11-30T12:36:19.918410Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2025-09-15\mag\magnetometers.csv
+2026-11-30T12:36:19.929267Z INFO  info    Adding sites for event 2026-01-19 from data source NERC to info.csv.
+2026-11-30T12:36:19.929267Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2026-01-19\gic\gic_monitors.csv
+2026-11-30T12:36:19.942380Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2026-01-19\mag\magnetometers.csv
+2026-11-30T12:36:19.950911Z INFO  info    Adding sites for event 2024-05-10 from data source NERC to info.csv.
+2026-11-30T12:36:19.950911Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2024-05-10\gic\gic_monitors.csv
+2026-11-30T12:36:19.967823Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2024-05-10\mag\magnetometers.csv
+2026-11-30T12:36:20.011692Z INFO  info    Saving info to C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.csv
+2026-11-30T12:36:20.029274Z INFO  info Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.csv
+2026-11-30T12:36:27.478078Z INFO  info Adding interpolated OTT beta and log10 beta columns to extended info_df
+2026-11-30T12:36:27.478078Z INFO  info   Reading C:\Users\lwilker\Documents\GitHub\SWERVE-common\pulkkinen\waveforms_All.mat
+2026-11-30T12:36:27.978326Z WARN  info     Warning: Could not interpolate beta for site 10698 at (26.1,-98.1)
+2026-11-30T12:36:27.990654Z WARN  info     Warning: Could not interpolate beta for site 10513 at (26.1,-97.6)
+2026-11-30T12:36:27.990654Z WARN  info     Warning: Could not interpolate beta for site 10515 at (26.1,-97.6)
+2026-11-30T12:36:27.990654Z WARN  info     Warning: Could not interpolate beta for site 10538 at (26.3,-98.2)
+2026-11-30T12:36:27.990654Z WARN  info     Warning: Could not interpolate beta for site 10539 at (26.3,-98.2)
+2026-11-30T12:36:27.990654Z WARN  info     Warning: Could not interpolate beta for site 10548 at (26.2,-98.2)
+2026-11-30T12:36:27.990654Z WARN  info     Warning: Could not interpolate beta for site 10549 at (26.2,-98.2)
+2026-11-30T12:36:27.990654Z WARN  info     Warning: Could not interpolate beta for site 10565 at (26.1,-98.2)
+2026-11-30T12:36:27.990654Z WARN  info     Warning: Could not interpolate beta for site 10698 at (26.1,-98.1)
+2026-11-30T12:36:27.990654Z WARN  info     Warning: Could not interpolate beta for site 10513 at (26.1,-97.6)
+2026-11-30T12:36:27.990654Z WARN  info     Warning: Could not interpolate beta for site 10515 at (26.1,-97.6)
+2026-11-30T12:36:27.990654Z WARN  info     Warning: Could not interpolate beta for site 10538 at (26.3,-98.2)
+2026-11-30T12:36:27.990654Z WARN  info     Warning: Could not interpolate beta for site 10539 at (26.3,-98.2)
+2026-11-30T12:36:27.990654Z WARN  info     Warning: Could not interpolate beta for site 10548 at (26.2,-98.2)
+2026-11-30T12:36:27.990654Z WARN  info     Warning: Could not interpolate beta for site 10549 at (26.2,-98.2)
+2026-11-30T12:36:27.990654Z WARN  info     Warning: Could not interpolate beta for site 10565 at (26.1,-98.2)
+2026-11-30T12:36:27.990654Z WARN  info     Warning: Could not interpolate beta for site 10698 at (26.1,-98.1)
+2026-11-30T12:36:27.990654Z WARN  info     Warning: Could not interpolate beta for site 10513 at (26.1,-97.6)
+2026-11-30T12:36:27.990654Z WARN  info     Warning: Could not interpolate beta for site 10515 at (26.1,-97.6)
+2026-11-30T12:36:27.990654Z WARN  info     Warning: Could not interpolate beta for site 10538 at (26.3,-98.2)
+2026-11-30T12:36:27.990654Z WARN  info     Warning: Could not interpolate beta for site 10539 at (26.3,-98.2)
+2026-11-30T12:36:27.990654Z WARN  info     Warning: Could not interpolate beta for site 10548 at (26.2,-98.2)
+2026-11-30T12:36:27.990654Z WARN  info     Warning: Could not interpolate beta for site 10549 at (26.2,-98.2)
+2026-11-30T12:36:27.990654Z WARN  info     Warning: Could not interpolate beta for site 10565 at (26.1,-98.2)
+2026-11-30T12:36:28.772955Z INFO  info Adding geomagnetic coordinates and alpha to extended info_df
+2026-11-30T12:36:31.676787Z INFO  info Adding Bor simulation sites to extended info_df
+2026-11-30T12:36:31.676787Z INFO  info   Reading: C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\bor\2024-05-10\gic\gic_mean_df_1.csv
+2026-11-30T12:36:32.816945Z INFO  info Matched 49 Bor simulation sites to the current measured sites.
+2026-11-30T12:36:39.781059Z INFO  info Adding nearest voltage to extended info_df
+2026-11-30T12:36:47.111296Z INFO  info   Reading C:\Users\lwilker\Documents\GitHub\SWERVE-common\nerc_gdf\nerc_gdf.geojson
+2026-11-30T12:36:47.482121Z INFO  info   Writing C:\Users\lwilker\Documents\GitHub\SWERVE-common\nerc_gdf\nerc_gdf_mapped.csv
+2026-11-30T12:36:47.618376Z INFO  info Wrote C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.extended.csv
+2026-11-30T12:36:47.618376Z INFO  info Preparing C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.extended.json
+2026-11-30T12:36:47.656404Z INFO  info Writing C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.extended.json
+2026-12-02T11:27:12.837809Z INFO  info    Adding sites for event 2025-11-12 from data source NERC to info.csv.
+2026-12-02T11:27:12.837809Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2025-11-12\gic\gic_monitors.csv
+2026-12-02T11:27:12.865376Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2025-11-12\mag\magnetometers.csv
+2026-12-02T11:27:12.886075Z INFO  info    Adding sites for event 2024-10-10 from data source NERC to info.csv.
+2026-12-02T11:27:12.891684Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2024-10-10\gic\gic_monitors.csv
+2026-12-02T11:27:12.915835Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2024-10-10\mag\magnetometers.csv
+2026-12-02T11:27:13.017565Z INFO  info    Saving info to C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.csv
+2026-12-02T11:27:13.050986Z INFO  info Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.csv
+2026-12-02T11:27:22.481400Z INFO  info Adding interpolated OTT beta and log10 beta columns to extended info_df
+2026-12-02T11:27:22.481400Z INFO  info   Reading C:\Users\lwilker\Documents\GitHub\SWERVE-common\pulkkinen\waveforms_All.mat
+2026-12-02T11:27:23.812044Z WARN  info     Warning: Could not interpolate beta for site 10513 at (26.1,-97.6)
+2026-12-02T11:27:23.812044Z WARN  info     Warning: Could not interpolate beta for site 10515 at (26.1,-97.6)
+2026-12-02T11:27:23.812044Z WARN  info     Warning: Could not interpolate beta for site 10538 at (26.3,-98.2)
+2026-12-02T11:27:23.812044Z WARN  info     Warning: Could not interpolate beta for site 10539 at (26.3,-98.2)
+2026-12-02T11:27:23.812044Z WARN  info     Warning: Could not interpolate beta for site 10548 at (26.2,-98.2)
+2026-12-02T11:27:23.812044Z WARN  info     Warning: Could not interpolate beta for site 10549 at (26.2,-98.2)
+2026-12-02T11:27:23.827891Z WARN  info     Warning: Could not interpolate beta for site 10565 at (26.1,-98.2)
+2026-12-02T11:27:23.828262Z WARN  info     Warning: Could not interpolate beta for site 10698 at (26.1,-98.1)
+2026-12-02T11:27:23.828262Z WARN  info     Warning: Could not interpolate beta for site 10513 at (26.1,-97.6)
+2026-12-02T11:27:23.828262Z WARN  info     Warning: Could not interpolate beta for site 10515 at (26.1,-97.6)
+2026-12-02T11:27:23.828262Z WARN  info     Warning: Could not interpolate beta for site 10538 at (26.3,-98.2)
+2026-12-02T11:27:23.828262Z WARN  info     Warning: Could not interpolate beta for site 10539 at (26.3,-98.2)
+2026-12-02T11:27:23.834199Z WARN  info     Warning: Could not interpolate beta for site 10548 at (26.2,-98.2)
+2026-12-02T11:27:23.834199Z WARN  info     Warning: Could not interpolate beta for site 10549 at (26.2,-98.2)
+2026-12-02T11:27:23.834199Z WARN  info     Warning: Could not interpolate beta for site 10565 at (26.1,-98.2)
+2026-12-02T11:27:24.366845Z INFO  info Adding geomagnetic coordinates and alpha to extended info_df
+2026-12-02T11:27:28.651576Z INFO  info Adding Bor simulation sites to extended info_df
+2026-12-02T11:27:28.651576Z INFO  info   Reading: C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\bor\2024-05-10\gic\gic_mean_df_1.csv
+2026-12-02T11:27:32.119314Z INFO  info Matched 49 Bor simulation sites to the current measured sites.
+2026-12-02T11:27:39.644258Z INFO  info Adding nearest voltage to extended info_df
+2026-12-02T11:27:52.552836Z INFO  info   Reading C:\Users\lwilker\Documents\GitHub\SWERVE-common\nerc_gdf\nerc_gdf.geojson
+2026-12-02T11:27:53.481888Z INFO  info   Writing C:\Users\lwilker\Documents\GitHub\SWERVE-common\nerc_gdf\nerc_gdf_mapped.csv
+2026-12-02T11:27:53.725530Z INFO  info Wrote C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.extended.csv
+2026-12-02T11:27:53.725530Z INFO  info Preparing C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.extended.json
+2026-12-02T11:27:53.800420Z INFO  info Writing C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.extended.json
+2026-12-02T11:39:07.805547Z INFO  info    Adding sites for event 2025-11-12 from data source NERC to info.csv.
+2026-12-02T11:39:07.805547Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2025-11-12\gic\gic_monitors.csv
+2026-12-02T11:39:07.841084Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2025-11-12\mag\magnetometers.csv
+2026-12-02T11:39:07.871800Z INFO  info    Adding sites for event 2024-10-10 from data source NERC to info.csv.
+2026-12-02T11:39:07.871800Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2024-10-10\gic\gic_monitors.csv
+2026-12-02T11:39:07.901061Z INFO  info     Reading C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\nerc\2024-10-10\mag\magnetometers.csv
+2026-12-02T11:39:07.962800Z INFO  info    Saving info to C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.csv
+2026-12-02T11:39:07.976193Z INFO  info Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.csv
+2026-12-02T11:39:18.355379Z INFO  info Adding interpolated OTT beta and log10 beta columns to extended info_df
+2026-12-02T11:39:18.355379Z INFO  info   Reading C:\Users\lwilker\Documents\GitHub\SWERVE-common\pulkkinen\waveforms_All.mat
+2026-12-02T11:39:19.464432Z WARN  info     Warning: Could not interpolate beta for site 10513 at (26.1,-97.6)
+2026-12-02T11:39:19.464432Z WARN  info     Warning: Could not interpolate beta for site 10515 at (26.1,-97.6)
+2026-12-02T11:39:19.464432Z WARN  info     Warning: Could not interpolate beta for site 10538 at (26.3,-98.2)
+2026-12-02T11:39:19.464432Z WARN  info     Warning: Could not interpolate beta for site 10539 at (26.3,-98.2)
+2026-12-02T11:39:19.464432Z WARN  info     Warning: Could not interpolate beta for site 10548 at (26.2,-98.2)
+2026-12-02T11:39:19.464432Z WARN  info     Warning: Could not interpolate beta for site 10549 at (26.2,-98.2)
+2026-12-02T11:39:19.464432Z WARN  info     Warning: Could not interpolate beta for site 10565 at (26.1,-98.2)
+2026-12-02T11:39:19.464432Z WARN  info     Warning: Could not interpolate beta for site 10698 at (26.1,-98.1)
+2026-12-02T11:39:19.464432Z WARN  info     Warning: Could not interpolate beta for site 10513 at (26.1,-97.6)
+2026-12-02T11:39:19.464432Z WARN  info     Warning: Could not interpolate beta for site 10515 at (26.1,-97.6)
+2026-12-02T11:39:19.464432Z WARN  info     Warning: Could not interpolate beta for site 10538 at (26.3,-98.2)
+2026-12-02T11:39:19.464432Z WARN  info     Warning: Could not interpolate beta for site 10539 at (26.3,-98.2)
+2026-12-02T11:39:19.464432Z WARN  info     Warning: Could not interpolate beta for site 10548 at (26.2,-98.2)
+2026-12-02T11:39:19.464432Z WARN  info     Warning: Could not interpolate beta for site 10549 at (26.2,-98.2)
+2026-12-02T11:39:19.464432Z WARN  info     Warning: Could not interpolate beta for site 10565 at (26.1,-98.2)
+2026-12-02T11:39:20.285850Z INFO  info Adding geomagnetic coordinates and alpha to extended info_df
+2026-12-02T11:39:24.195535Z INFO  info Adding Bor simulation sites to extended info_df
+2026-12-02T11:39:24.195535Z WARN  info Simulation file C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\bor\2024-10-10\gic\gic_mean_df_1.csv does not exist. Skipping add_sim_site for event 2024-10-10.
+2026-12-02T11:39:24.195535Z WARN  info Simulation file C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\bor\2025-11-12\gic\gic_mean_df_1.csv does not exist. Skipping add_sim_site for event 2025-11-12.
+2026-12-02T11:39:24.195535Z INFO  info Skipping add_sim_site: no Bor simulation associations match the current measured sites.
+2026-12-02T11:39:32.400962Z INFO  info Adding nearest voltage to extended info_df
+2026-12-02T11:39:44.646588Z INFO  info   Reading C:\Users\lwilker\Documents\GitHub\SWERVE-common\nerc_gdf\nerc_gdf.geojson
+2026-12-02T11:39:45.505023Z INFO  info   Writing C:\Users\lwilker\Documents\GitHub\SWERVE-common\nerc_gdf\nerc_gdf_mapped.csv
+2026-12-02T11:39:45.712069Z INFO  info Wrote C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.extended.csv
+2026-12-02T11:39:45.712069Z INFO  info Preparing C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.extended.json
+2026-12-02T11:39:45.784550Z INFO  info Writing C:\Users\lwilker\Documents\GitHub\SWERVE\info\nerc\info.extended.json

@@ -446,3 +446,763 @@
 2026-09-24T06:22:17.358294Z INFO  info Wrote C:\Users\lwilker\Documents\GitHub\SWERVE\info\marsal_config\info.extended.csv
 2026-09-24T06:22:17.358294Z INFO  info Preparing C:\Users\lwilker\Documents\GitHub\SWERVE\info\marsal_config\info.extended.json
 2026-09-24T06:22:17.358294Z INFO  info Writing C:\Users\lwilker\Documents\GitHub\SWERVE\info\marsal_config\info.extended.json
+2026-11-20T09:52:32.555308Z INFO  info    Adding sites for event 2020-07-13 from data source Marsal2021 to info.csv.
+2026-11-20T09:52:32.558934Z WARN  info    Data type GIC not found for source Marsal2021 and event 2020-07-13. Skipping...
+2026-11-20T09:52:32.576209Z WARN  info    Event 2020-07-13 not found for data source Marsal2025. Skipping...
+2026-11-20T09:52:32.577409Z INFO  info    Adding sites for event 2020-07-24 from data source Marsal2021 to info.csv.
+2026-11-20T09:52:32.577409Z WARN  info    Data type GIC not found for source Marsal2021 and event 2020-07-24. Skipping...
+2026-11-20T09:52:32.579309Z WARN  info    Event 2020-07-24 not found for data source Marsal2025. Skipping...
+2026-11-20T09:52:32.580788Z INFO  info    Adding sites for event 2020-08-28 from data source Marsal2021 to info.csv.
+2026-11-20T09:52:32.580788Z WARN  info    Data type GIC not found for source Marsal2021 and event 2020-08-28. Skipping...
+2026-11-20T09:52:32.580788Z WARN  info    Event 2020-08-28 not found for data source Marsal2025. Skipping...
+2026-11-20T09:52:32.583760Z INFO  info    Adding sites for event 2021-03-06 from data source Marsal2021 to info.csv.
+2026-11-20T09:52:32.583760Z WARN  info    Data type GIC not found for source Marsal2021 and event 2021-03-06. Skipping...
+2026-11-20T09:52:32.585634Z WARN  info    Event 2021-03-06 not found for data source Marsal2025. Skipping...
+2026-11-20T09:52:32.586224Z INFO  info    Adding sites for event 2021-03-24 from data source Marsal2021 to info.csv.
+2026-11-20T09:52:32.586224Z WARN  info    Data type GIC not found for source Marsal2021 and event 2021-03-24. Skipping...
+2026-11-20T09:52:32.587532Z WARN  info    Event 2021-03-24 not found for data source Marsal2025. Skipping...
+2026-11-20T09:52:32.588531Z INFO  info    Adding sites for event 2021-04-23 from data source Marsal2021 to info.csv.
+2026-11-20T09:52:32.588531Z WARN  info    Data type GIC not found for source Marsal2021 and event 2021-04-23. Skipping...
+2026-11-20T09:52:32.590530Z WARN  info    Event 2021-04-23 not found for data source Marsal2025. Skipping...
+2026-11-20T09:52:32.590530Z INFO  info    Adding sites for event 2021-05-12 from data source Marsal2021 to info.csv.
+2026-11-20T09:52:32.590530Z WARN  info    Data type GIC not found for source Marsal2021 and event 2021-05-12. Skipping...
+2026-11-20T09:52:32.592664Z INFO  info    Adding sites for event 2021-05-12 from data source Marsal2025 to info.csv.
+2026-11-20T09:52:32.592664Z WARN  info    Data type GIC not found for source Marsal2025 and event 2021-05-12. Skipping...
+2026-11-20T09:52:32.606841Z INFO  info    Adding sites for event 2021-05-26 from data source Marsal2021 to info.csv.
+2026-11-20T09:52:32.606841Z WARN  info    Data type GIC not found for source Marsal2021 and event 2021-05-26. Skipping...
+2026-11-20T09:52:32.609234Z WARN  info    Event 2021-05-26 not found for data source Marsal2025. Skipping...
+2026-11-20T09:52:32.610247Z WARN  info    Event 2021-11-03 not found for data source Marsal2021. Skipping...
+2026-11-20T09:52:32.610247Z INFO  info    Adding sites for event 2021-11-03 from data source Marsal2025 to info.csv.
+2026-11-20T09:52:32.610247Z WARN  info    Data type GIC not found for source Marsal2025 and event 2021-11-03. Skipping...
+2026-11-20T09:52:32.612381Z WARN  info    Event 2022-07-23 not found for data source Marsal2021. Skipping...
+2026-11-20T09:52:32.612381Z INFO  info    Adding sites for event 2022-07-23 from data source Marsal2025 to info.csv.
+2026-11-20T09:52:32.612381Z WARN  info    Data type GIC not found for source Marsal2025 and event 2022-07-23. Skipping...
+2026-11-20T09:52:32.612381Z WARN  info    Event 2023-02-26 not found for data source Marsal2021. Skipping...
+2026-11-20T09:52:32.612381Z INFO  info    Adding sites for event 2023-02-26 from data source Marsal2025 to info.csv.
+2026-11-20T09:52:32.612381Z WARN  info    Data type GIC not found for source Marsal2025 and event 2023-02-26. Skipping...
+2026-11-20T09:52:32.616194Z WARN  info    Event 2023-04-23 not found for data source Marsal2021. Skipping...
+2026-11-20T09:52:32.617056Z INFO  info    Adding sites for event 2023-04-23 from data source Marsal2025 to info.csv.
+2026-11-20T09:52:32.617056Z WARN  info    Data type GIC not found for source Marsal2025 and event 2023-04-23. Skipping...
+2026-11-20T09:52:32.618065Z WARN  info    Event 2023-05-09 not found for data source Marsal2021. Skipping...
+2026-11-20T09:52:32.619066Z INFO  info    Adding sites for event 2023-05-09 from data source Marsal2025 to info.csv.
+2026-11-20T09:52:32.619066Z WARN  info    Data type GIC not found for source Marsal2025 and event 2023-05-09. Skipping...
+2026-11-20T09:52:32.620408Z WARN  info    Event 2023-09-24 not found for data source Marsal2021. Skipping...
+2026-11-20T09:52:32.621269Z INFO  info    Adding sites for event 2023-09-24 from data source Marsal2025 to info.csv.
+2026-11-20T09:52:32.621269Z WARN  info    Data type GIC not found for source Marsal2025 and event 2023-09-24. Skipping...
+2026-11-20T09:52:32.622279Z WARN  info    Event 2024-03-24 not found for data source Marsal2021. Skipping...
+2026-11-20T09:52:32.622279Z INFO  info    Adding sites for event 2024-03-24 from data source Marsal2025 to info.csv.
+2026-11-20T09:52:32.624347Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-03-24. Skipping...
+2026-11-20T09:52:32.624347Z WARN  info    Event 2024-04-19 not found for data source Marsal2021. Skipping...
+2026-11-20T09:52:32.624347Z INFO  info    Adding sites for event 2024-04-19 from data source Marsal2025 to info.csv.
+2026-11-20T09:52:32.624347Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-04-19. Skipping...
+2026-11-20T09:52:32.627305Z WARN  info    Event 2024-05-10 not found for data source Marsal2021. Skipping...
+2026-11-20T09:52:32.628317Z INFO  info    Adding sites for event 2024-05-10 from data source Marsal2025 to info.csv.
+2026-11-20T09:52:32.628317Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-05-10. Skipping...
+2026-11-20T09:52:32.630005Z WARN  info    Event 2024-05-16 not found for data source Marsal2021. Skipping...
+2026-11-20T09:52:32.631070Z INFO  info    Adding sites for event 2024-05-16 from data source Marsal2025 to info.csv.
+2026-11-20T09:52:32.631070Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-05-16. Skipping...
+2026-11-20T09:52:32.633076Z WARN  info    Event 2024-06-07 not found for data source Marsal2021. Skipping...
+2026-11-20T09:52:32.633076Z INFO  info    Adding sites for event 2024-06-07 from data source Marsal2025 to info.csv.
+2026-11-20T09:52:32.633076Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-06-07. Skipping...
+2026-11-20T09:52:32.634076Z WARN  info    Event 2024-06-28 not found for data source Marsal2021. Skipping...
+2026-11-20T09:52:32.634076Z INFO  info    Adding sites for event 2024-06-28 from data source Marsal2025 to info.csv.
+2026-11-20T09:52:32.634076Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-06-28. Skipping...
+2026-11-20T09:52:32.634076Z WARN  info    Event 2024-08-12 not found for data source Marsal2021. Skipping...
+2026-11-20T09:52:32.634076Z INFO  info    Adding sites for event 2024-08-12 from data source Marsal2025 to info.csv.
+2026-11-20T09:52:32.634076Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-08-12. Skipping...
+2026-11-20T09:52:32.634076Z WARN  info    Event 2024-08-17 not found for data source Marsal2021. Skipping...
+2026-11-20T09:52:32.634076Z INFO  info    Adding sites for event 2024-08-17 from data source Marsal2025 to info.csv.
+2026-11-20T09:52:32.634076Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-08-17. Skipping...
+2026-11-20T09:52:32.701135Z INFO  info    Saving info to C:\Users\lwilker\Documents\GitHub\SWERVE\info\marsal\info.csv
+2026-11-20T09:52:32.726179Z INFO  info Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\marsal\info.csv
+2026-11-20T09:52:41.087358Z INFO  info Adding interpolated OTT beta and log10 beta columns to extended info_df
+2026-11-20T09:52:41.087358Z INFO  info   Reading C:\Users\lwilker\Documents\GitHub\SWERVE-common\pulkkinen\waveforms_All.mat
+2026-11-20T09:52:42.491614Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:52:42.491614Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:52:42.491614Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:52:42.491614Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:52:42.496001Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T09:52:42.496001Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T09:52:42.496001Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:52:42.498013Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:52:42.499022Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T09:52:42.499022Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T09:52:42.499022Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:52:42.501033Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:52:42.501336Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:52:42.502356Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:52:42.502356Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:52:42.504342Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:52:42.504342Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:52:42.504342Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:52:42.505476Z WARN  info     Warning: Could not interpolate beta for site VIL line at (41.173011333333335,0.4080966666666666)
+2026-11-20T09:52:42.505476Z WARN  info     Warning: Could not interpolate beta for site VIL ref at (41.171434,0.4077203333333333)
+2026-11-20T09:52:42.506381Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T09:52:42.506381Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T09:52:42.507338Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:52:42.507682Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:52:42.508254Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:52:42.508254Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:52:42.509262Z WARN  info     Warning: Could not interpolate beta for site VIL line at (41.173011333333335,0.4080966666666666)
+2026-11-20T09:52:42.509262Z WARN  info     Warning: Could not interpolate beta for site VIL ref at (41.171434,0.4077203333333333)
+2026-11-20T09:52:42.510270Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T09:52:42.510270Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T09:52:42.511269Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:52:42.511269Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:52:42.512269Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:52:42.512269Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:52:42.512269Z WARN  info     Warning: Could not interpolate beta for site VIL line at (41.173011333333335,0.4080966666666666)
+2026-11-20T09:52:42.513537Z WARN  info     Warning: Could not interpolate beta for site VIL ref at (41.171434,0.4077203333333333)
+2026-11-20T09:52:42.514036Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:52:42.514036Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:52:42.514036Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:52:42.515302Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:52:42.515302Z WARN  info     Warning: Could not interpolate beta for site VIL line at (41.173011333333335,0.4080966666666666)
+2026-11-20T09:52:42.516304Z WARN  info     Warning: Could not interpolate beta for site VIL ref at (41.171434,0.4077203333333333)
+2026-11-20T09:52:42.516304Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T09:52:42.516304Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T09:52:42.517302Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:52:42.517302Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:52:42.518197Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T09:52:42.518197Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T09:52:42.519449Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T09:52:42.519449Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T09:52:42.521457Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:52:42.521457Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:52:42.521457Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:52:42.523467Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:52:42.523467Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T09:52:42.523467Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T09:52:42.523467Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:52:42.524977Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:52:42.525588Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:52:42.525588Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:52:42.526598Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T09:52:42.526598Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T09:52:42.526598Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T09:52:42.527598Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T09:52:42.527598Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:52:42.527598Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:52:42.528596Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:52:42.528596Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:52:42.529597Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T09:52:42.529597Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T09:52:42.529597Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T09:52:42.530597Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T09:52:42.530597Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:52:42.530597Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:52:42.532651Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:52:42.532651Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:52:42.533847Z WARN  info     Warning: Could not interpolate beta for site CHI line at (40.167025333333335,-3.4283451666666664)
+2026-11-20T09:52:42.533847Z WARN  info     Warning: Could not interpolate beta for site CHI ref at (40.169217,-3.4229776666666667)
+2026-11-20T09:52:42.534856Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T09:52:42.534856Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T09:52:42.534856Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:52:42.536183Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:52:42.536692Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:52:42.537179Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:52:42.537179Z WARN  info     Warning: Could not interpolate beta for site CHI line at (40.167025333333335,-3.4283451666666664)
+2026-11-20T09:52:42.538188Z WARN  info     Warning: Could not interpolate beta for site CHI ref at (40.169217,-3.4229776666666667)
+2026-11-20T09:52:42.538188Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T09:52:42.539764Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T09:52:42.539764Z WARN  info     Warning: Could not interpolate beta for site MNR line at (39.90542883333333,4.1837785)
+2026-11-20T09:52:42.540852Z WARN  info     Warning: Could not interpolate beta for site MNR ref at (39.903235333333335,4.181145666666667)
+2026-11-20T09:52:42.540852Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:52:42.540852Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:52:42.542328Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:52:42.542328Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:52:42.543336Z WARN  info     Warning: Could not interpolate beta for site CHI line at (40.167025333333335,-3.4283451666666664)
+2026-11-20T09:52:42.543336Z WARN  info     Warning: Could not interpolate beta for site CHI ref at (40.169217,-3.4229776666666667)
+2026-11-20T09:52:42.543336Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T09:52:42.544336Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T09:52:42.545430Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:52:42.546387Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:52:42.546387Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:52:42.547395Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:52:42.547395Z WARN  info     Warning: Could not interpolate beta for site CHI line at (40.167025333333335,-3.4283451666666664)
+2026-11-20T09:52:42.547395Z WARN  info     Warning: Could not interpolate beta for site CHI ref at (40.169217,-3.4229776666666667)
+2026-11-20T09:52:42.548682Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T09:52:42.548682Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T09:52:42.549691Z WARN  info     Warning: Could not interpolate beta for site MAS line at (41.175077,0.3272508333333333)
+2026-11-20T09:52:42.549691Z WARN  info     Warning: Could not interpolate beta for site MAS ref at (41.173462666666666,0.3259615)
+2026-11-20T09:52:42.550564Z WARN  info     Warning: Could not interpolate beta for site MNR line at (39.90542883333333,4.1837785)
+2026-11-20T09:52:42.551938Z WARN  info     Warning: Could not interpolate beta for site MNR ref at (39.903235333333335,4.181145666666667)
+2026-11-20T09:52:42.552881Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:52:42.552881Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:52:42.552881Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:52:42.552881Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:52:42.552881Z WARN  info     Warning: Could not interpolate beta for site MAS line at (41.175077,0.3272508333333333)
+2026-11-20T09:52:42.552881Z WARN  info     Warning: Could not interpolate beta for site MAS ref at (41.173462666666666,0.3259615)
+2026-11-20T09:52:42.552881Z WARN  info     Warning: Could not interpolate beta for site MAS line at (41.175077,0.3272508333333333)
+2026-11-20T09:52:42.552881Z WARN  info     Warning: Could not interpolate beta for site MAS ref at (41.173462666666666,0.3259615)
+2026-11-20T09:52:42.552881Z WARN  info     Warning: Could not interpolate beta for site MAS line at (41.175077,0.3272508333333333)
+2026-11-20T09:52:42.558134Z WARN  info     Warning: Could not interpolate beta for site MAS ref at (41.173462666666666,0.3259615)
+2026-11-20T09:52:42.558533Z WARN  info     Warning: Could not interpolate beta for site CHI line at (40.167025333333335,-3.4283451666666664)
+2026-11-20T09:52:42.559429Z WARN  info     Warning: Could not interpolate beta for site CHI ref at (40.169217,-3.4229776666666667)
+2026-11-20T09:52:42.559429Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T09:52:42.560443Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T09:52:42.560443Z WARN  info     Warning: Could not interpolate beta for site MAS line at (41.175077,0.3272508333333333)
+2026-11-20T09:52:42.561441Z WARN  info     Warning: Could not interpolate beta for site MAS ref at (41.173462666666666,0.3259615)
+2026-11-20T09:52:42.561441Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:52:42.561441Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:52:42.562949Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:52:42.563270Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:52:42.563270Z WARN  info     Warning: Could not interpolate beta for site CHI line at (40.167025333333335,-3.4283451666666664)
+2026-11-20T09:52:42.563270Z WARN  info     Warning: Could not interpolate beta for site CHI ref at (40.169217,-3.4229776666666667)
+2026-11-20T09:52:42.565279Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T09:52:42.565279Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T09:52:42.565279Z WARN  info     Warning: Could not interpolate beta for site MAS line at (41.175077,0.3272508333333333)
+2026-11-20T09:52:42.565279Z WARN  info     Warning: Could not interpolate beta for site MAS ref at (41.173462666666666,0.3259615)
+2026-11-20T09:52:42.567290Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:52:42.568298Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:52:42.568298Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:52:42.569531Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:52:43.000240Z INFO  info Adding geomagnetic coordinates and alpha to extended info_df
+2026-11-20T09:52:43.995691Z INFO  info Adding Bor simulation sites to extended info_df
+2026-11-20T09:52:43.997698Z INFO  info   Reading: C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_original\bor\2024-05-10\gic\gic_mean_df_1.csv
+2026-11-20T09:58:51.873628Z INFO  info    Adding sites for event 2020-07-13 from data source Marsal2021 to info.csv.
+2026-11-20T09:58:51.873628Z WARN  info    Data type GIC not found for source Marsal2021 and event 2020-07-13. Skipping...
+2026-11-20T09:58:51.875632Z WARN  info    Event 2020-07-13 not found for data source Marsal2025. Skipping...
+2026-11-20T09:58:51.876628Z INFO  info    Adding sites for event 2020-07-24 from data source Marsal2021 to info.csv.
+2026-11-20T09:58:51.876628Z WARN  info    Data type GIC not found for source Marsal2021 and event 2020-07-24. Skipping...
+2026-11-20T09:58:51.876628Z WARN  info    Event 2020-07-24 not found for data source Marsal2025. Skipping...
+2026-11-20T09:58:51.878135Z INFO  info    Adding sites for event 2020-08-28 from data source Marsal2021 to info.csv.
+2026-11-20T09:58:51.878135Z WARN  info    Data type GIC not found for source Marsal2021 and event 2020-08-28. Skipping...
+2026-11-20T09:58:51.878135Z WARN  info    Event 2020-08-28 not found for data source Marsal2025. Skipping...
+2026-11-20T09:58:51.878135Z INFO  info    Adding sites for event 2021-03-06 from data source Marsal2021 to info.csv.
+2026-11-20T09:58:51.880977Z WARN  info    Data type GIC not found for source Marsal2021 and event 2021-03-06. Skipping...
+2026-11-20T09:58:51.881987Z WARN  info    Event 2021-03-06 not found for data source Marsal2025. Skipping...
+2026-11-20T09:58:51.881987Z INFO  info    Adding sites for event 2021-03-24 from data source Marsal2021 to info.csv.
+2026-11-20T09:58:51.882986Z WARN  info    Data type GIC not found for source Marsal2021 and event 2021-03-24. Skipping...
+2026-11-20T09:58:51.883987Z WARN  info    Event 2021-03-24 not found for data source Marsal2025. Skipping...
+2026-11-20T09:58:51.884989Z INFO  info    Adding sites for event 2021-04-23 from data source Marsal2021 to info.csv.
+2026-11-20T09:58:51.884989Z WARN  info    Data type GIC not found for source Marsal2021 and event 2021-04-23. Skipping...
+2026-11-20T09:58:51.886149Z WARN  info    Event 2021-04-23 not found for data source Marsal2025. Skipping...
+2026-11-20T09:58:51.886657Z INFO  info    Adding sites for event 2021-05-12 from data source Marsal2021 to info.csv.
+2026-11-20T09:58:51.886984Z WARN  info    Data type GIC not found for source Marsal2021 and event 2021-05-12. Skipping...
+2026-11-20T09:58:51.887611Z INFO  info    Adding sites for event 2021-05-12 from data source Marsal2025 to info.csv.
+2026-11-20T09:58:51.887611Z WARN  info    Data type GIC not found for source Marsal2025 and event 2021-05-12. Skipping...
+2026-11-20T09:58:51.889619Z INFO  info    Adding sites for event 2021-05-26 from data source Marsal2021 to info.csv.
+2026-11-20T09:58:51.889619Z WARN  info    Data type GIC not found for source Marsal2021 and event 2021-05-26. Skipping...
+2026-11-20T09:58:51.890619Z WARN  info    Event 2021-05-26 not found for data source Marsal2025. Skipping...
+2026-11-20T09:58:51.891620Z WARN  info    Event 2021-11-03 not found for data source Marsal2021. Skipping...
+2026-11-20T09:58:51.891620Z INFO  info    Adding sites for event 2021-11-03 from data source Marsal2025 to info.csv.
+2026-11-20T09:58:51.891620Z WARN  info    Data type GIC not found for source Marsal2025 and event 2021-11-03. Skipping...
+2026-11-20T09:58:51.892416Z WARN  info    Event 2022-07-23 not found for data source Marsal2021. Skipping...
+2026-11-20T09:58:51.893234Z INFO  info    Adding sites for event 2022-07-23 from data source Marsal2025 to info.csv.
+2026-11-20T09:58:51.893574Z WARN  info    Data type GIC not found for source Marsal2025 and event 2022-07-23. Skipping...
+2026-11-20T09:58:51.894009Z WARN  info    Event 2023-02-26 not found for data source Marsal2021. Skipping...
+2026-11-20T09:58:51.894009Z INFO  info    Adding sites for event 2023-02-26 from data source Marsal2025 to info.csv.
+2026-11-20T09:58:51.894009Z WARN  info    Data type GIC not found for source Marsal2025 and event 2023-02-26. Skipping...
+2026-11-20T09:58:51.895521Z WARN  info    Event 2023-04-23 not found for data source Marsal2021. Skipping...
+2026-11-20T09:58:51.896531Z INFO  info    Adding sites for event 2023-04-23 from data source Marsal2025 to info.csv.
+2026-11-20T09:58:51.896531Z WARN  info    Data type GIC not found for source Marsal2025 and event 2023-04-23. Skipping...
+2026-11-20T09:58:51.897536Z WARN  info    Event 2023-05-09 not found for data source Marsal2021. Skipping...
+2026-11-20T09:58:51.897536Z INFO  info    Adding sites for event 2023-05-09 from data source Marsal2025 to info.csv.
+2026-11-20T09:58:51.897536Z WARN  info    Data type GIC not found for source Marsal2025 and event 2023-05-09. Skipping...
+2026-11-20T09:58:51.899121Z WARN  info    Event 2023-09-24 not found for data source Marsal2021. Skipping...
+2026-11-20T09:58:51.899121Z INFO  info    Adding sites for event 2023-09-24 from data source Marsal2025 to info.csv.
+2026-11-20T09:58:51.899121Z WARN  info    Data type GIC not found for source Marsal2025 and event 2023-09-24. Skipping...
+2026-11-20T09:58:51.900168Z WARN  info    Event 2024-03-24 not found for data source Marsal2021. Skipping...
+2026-11-20T09:58:51.901171Z INFO  info    Adding sites for event 2024-03-24 from data source Marsal2025 to info.csv.
+2026-11-20T09:58:51.901171Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-03-24. Skipping...
+2026-11-20T09:58:51.901938Z WARN  info    Event 2024-04-19 not found for data source Marsal2021. Skipping...
+2026-11-20T09:58:51.903137Z INFO  info    Adding sites for event 2024-04-19 from data source Marsal2025 to info.csv.
+2026-11-20T09:58:51.903137Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-04-19. Skipping...
+2026-11-20T09:58:51.904149Z WARN  info    Event 2024-05-10 not found for data source Marsal2021. Skipping...
+2026-11-20T09:58:51.904149Z INFO  info    Adding sites for event 2024-05-10 from data source Marsal2025 to info.csv.
+2026-11-20T09:58:51.904149Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-05-10. Skipping...
+2026-11-20T09:58:51.905778Z WARN  info    Event 2024-05-16 not found for data source Marsal2021. Skipping...
+2026-11-20T09:58:51.905778Z INFO  info    Adding sites for event 2024-05-16 from data source Marsal2025 to info.csv.
+2026-11-20T09:58:51.905778Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-05-16. Skipping...
+2026-11-20T09:58:51.905778Z WARN  info    Event 2024-06-07 not found for data source Marsal2021. Skipping...
+2026-11-20T09:58:51.908859Z INFO  info    Adding sites for event 2024-06-07 from data source Marsal2025 to info.csv.
+2026-11-20T09:58:51.908859Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-06-07. Skipping...
+2026-11-20T09:58:51.908859Z WARN  info    Event 2024-06-28 not found for data source Marsal2021. Skipping...
+2026-11-20T09:58:51.908859Z INFO  info    Adding sites for event 2024-06-28 from data source Marsal2025 to info.csv.
+2026-11-20T09:58:51.908859Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-06-28. Skipping...
+2026-11-20T09:58:51.912425Z WARN  info    Event 2024-08-12 not found for data source Marsal2021. Skipping...
+2026-11-20T09:58:51.912425Z INFO  info    Adding sites for event 2024-08-12 from data source Marsal2025 to info.csv.
+2026-11-20T09:58:51.913542Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-08-12. Skipping...
+2026-11-20T09:58:51.914546Z WARN  info    Event 2024-08-17 not found for data source Marsal2021. Skipping...
+2026-11-20T09:58:51.914546Z INFO  info    Adding sites for event 2024-08-17 from data source Marsal2025 to info.csv.
+2026-11-20T09:58:51.915877Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-08-17. Skipping...
+2026-11-20T09:58:51.959941Z INFO  info    Saving info to C:\Users\lwilker\Documents\GitHub\SWERVE\info\marsal\info.csv
+2026-11-20T09:58:51.968040Z INFO  info Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\marsal\info.csv
+2026-11-20T09:58:53.323915Z INFO  info Adding interpolated OTT beta and log10 beta columns to extended info_df
+2026-11-20T09:58:53.323915Z INFO  info   Reading C:\Users\lwilker\Documents\GitHub\SWERVE-common\pulkkinen\waveforms_All.mat
+2026-11-20T09:58:54.646840Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:58:54.647856Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:58:54.647856Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:58:54.648854Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:58:54.648854Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T09:58:54.649852Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T09:58:54.649852Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:58:54.650851Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:58:54.650851Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T09:58:54.650851Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T09:58:54.651849Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:58:54.651849Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:58:54.652861Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:58:54.652861Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:58:54.653861Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:58:54.653861Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:58:54.653861Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:58:54.653861Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:58:54.655409Z WARN  info     Warning: Could not interpolate beta for site VIL line at (41.173011333333335,0.4080966666666666)
+2026-11-20T09:58:54.655409Z WARN  info     Warning: Could not interpolate beta for site VIL ref at (41.171434,0.4077203333333333)
+2026-11-20T09:58:54.656055Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T09:58:54.656778Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T09:58:54.656778Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:58:54.656778Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:58:54.657830Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:58:54.657830Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:58:54.658827Z WARN  info     Warning: Could not interpolate beta for site VIL line at (41.173011333333335,0.4080966666666666)
+2026-11-20T09:58:54.658827Z WARN  info     Warning: Could not interpolate beta for site VIL ref at (41.171434,0.4077203333333333)
+2026-11-20T09:58:54.659698Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T09:58:54.659698Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T09:58:54.659698Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:58:54.659698Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:58:54.661724Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:58:54.661724Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:58:54.661724Z WARN  info     Warning: Could not interpolate beta for site VIL line at (41.173011333333335,0.4080966666666666)
+2026-11-20T09:58:54.662734Z WARN  info     Warning: Could not interpolate beta for site VIL ref at (41.171434,0.4077203333333333)
+2026-11-20T09:58:54.662734Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:58:54.663733Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:58:54.663733Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:58:54.664732Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:58:54.664732Z WARN  info     Warning: Could not interpolate beta for site VIL line at (41.173011333333335,0.4080966666666666)
+2026-11-20T09:58:54.665734Z WARN  info     Warning: Could not interpolate beta for site VIL ref at (41.171434,0.4077203333333333)
+2026-11-20T09:58:54.665734Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T09:58:54.665734Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T09:58:54.666979Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:58:54.667548Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:58:54.667548Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T09:58:54.667548Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T09:58:54.669024Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T09:58:54.669024Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T09:58:54.669815Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:58:54.669815Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:58:54.669815Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:58:54.670825Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:58:54.670825Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T09:58:54.671824Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T09:58:54.671824Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:58:54.672824Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:58:54.672824Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:58:54.672824Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:58:54.673825Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T09:58:54.673825Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T09:58:54.674835Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T09:58:54.674835Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T09:58:54.674835Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:58:54.674835Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:58:54.677016Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:58:54.677611Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:58:54.677611Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T09:58:54.678625Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T09:58:54.678625Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T09:58:54.678625Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T09:58:54.679624Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:58:54.679624Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:58:54.680623Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:58:54.680623Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:58:54.683139Z WARN  info     Warning: Could not interpolate beta for site CHI line at (40.167025333333335,-3.4283451666666664)
+2026-11-20T09:58:54.684783Z WARN  info     Warning: Could not interpolate beta for site CHI ref at (40.169217,-3.4229776666666667)
+2026-11-20T09:58:54.685350Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T09:58:54.685350Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T09:58:54.686367Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:58:54.686367Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:58:54.687359Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:58:54.687359Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:58:54.687359Z WARN  info     Warning: Could not interpolate beta for site CHI line at (40.167025333333335,-3.4283451666666664)
+2026-11-20T09:58:54.688864Z WARN  info     Warning: Could not interpolate beta for site CHI ref at (40.169217,-3.4229776666666667)
+2026-11-20T09:58:54.688864Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T09:58:54.688864Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T09:58:54.689871Z WARN  info     Warning: Could not interpolate beta for site MNR line at (39.90542883333333,4.1837785)
+2026-11-20T09:58:54.689871Z WARN  info     Warning: Could not interpolate beta for site MNR ref at (39.903235333333335,4.181145666666667)
+2026-11-20T09:58:54.690871Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:58:54.690871Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:58:54.690871Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:58:54.690871Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:58:54.690871Z WARN  info     Warning: Could not interpolate beta for site CHI line at (40.167025333333335,-3.4283451666666664)
+2026-11-20T09:58:54.693339Z WARN  info     Warning: Could not interpolate beta for site CHI ref at (40.169217,-3.4229776666666667)
+2026-11-20T09:58:54.694053Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T09:58:54.694506Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T09:58:54.694506Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:58:54.695514Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:58:54.695514Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:58:54.695514Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:58:54.696512Z WARN  info     Warning: Could not interpolate beta for site CHI line at (40.167025333333335,-3.4283451666666664)
+2026-11-20T09:58:54.696512Z WARN  info     Warning: Could not interpolate beta for site CHI ref at (40.169217,-3.4229776666666667)
+2026-11-20T09:58:54.697518Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T09:58:54.697518Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T09:58:54.698514Z WARN  info     Warning: Could not interpolate beta for site MAS line at (41.175077,0.3272508333333333)
+2026-11-20T09:58:54.698514Z WARN  info     Warning: Could not interpolate beta for site MAS ref at (41.173462666666666,0.3259615)
+2026-11-20T09:58:54.699514Z WARN  info     Warning: Could not interpolate beta for site MNR line at (39.90542883333333,4.1837785)
+2026-11-20T09:58:54.699514Z WARN  info     Warning: Could not interpolate beta for site MNR ref at (39.903235333333335,4.181145666666667)
+2026-11-20T09:58:54.700362Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:58:54.700362Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:58:54.700362Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:58:54.701941Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:58:54.701941Z WARN  info     Warning: Could not interpolate beta for site MAS line at (41.175077,0.3272508333333333)
+2026-11-20T09:58:54.702729Z WARN  info     Warning: Could not interpolate beta for site MAS ref at (41.173462666666666,0.3259615)
+2026-11-20T09:58:54.702729Z WARN  info     Warning: Could not interpolate beta for site MAS line at (41.175077,0.3272508333333333)
+2026-11-20T09:58:54.702729Z WARN  info     Warning: Could not interpolate beta for site MAS ref at (41.173462666666666,0.3259615)
+2026-11-20T09:58:54.702729Z WARN  info     Warning: Could not interpolate beta for site MAS line at (41.175077,0.3272508333333333)
+2026-11-20T09:58:54.704241Z WARN  info     Warning: Could not interpolate beta for site MAS ref at (41.173462666666666,0.3259615)
+2026-11-20T09:58:54.704241Z WARN  info     Warning: Could not interpolate beta for site CHI line at (40.167025333333335,-3.4283451666666664)
+2026-11-20T09:58:54.704987Z WARN  info     Warning: Could not interpolate beta for site CHI ref at (40.169217,-3.4229776666666667)
+2026-11-20T09:58:54.704987Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T09:58:54.706183Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T09:58:54.706183Z WARN  info     Warning: Could not interpolate beta for site MAS line at (41.175077,0.3272508333333333)
+2026-11-20T09:58:54.707192Z WARN  info     Warning: Could not interpolate beta for site MAS ref at (41.173462666666666,0.3259615)
+2026-11-20T09:58:54.707192Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:58:54.707192Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:58:54.707192Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:58:54.707192Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:58:54.709251Z WARN  info     Warning: Could not interpolate beta for site CHI line at (40.167025333333335,-3.4283451666666664)
+2026-11-20T09:58:54.709251Z WARN  info     Warning: Could not interpolate beta for site CHI ref at (40.169217,-3.4229776666666667)
+2026-11-20T09:58:54.709251Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T09:58:54.709251Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T09:58:54.709251Z WARN  info     Warning: Could not interpolate beta for site MAS line at (41.175077,0.3272508333333333)
+2026-11-20T09:58:54.709251Z WARN  info     Warning: Could not interpolate beta for site MAS ref at (41.173462666666666,0.3259615)
+2026-11-20T09:58:54.709251Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T09:58:54.712051Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T09:58:54.712660Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T09:58:54.713039Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T09:58:54.849521Z INFO  info Adding geomagnetic coordinates and alpha to extended info_df
+2026-11-20T09:58:55.576450Z INFO  info Skipping add_sim_site: no measured TVA or NERC sites to match with Bor simulations.
+2026-11-20T09:59:02.179394Z INFO  info Adding nearest voltage to extended info_df
+2026-11-20T09:59:15.100822Z INFO  info Skipping nearest voltage: sites outside of CONUS.
+2026-11-20T09:59:15.103029Z INFO  info   Reading C:\Users\lwilker\Documents\GitHub\SWERVE-common\nerc_gdf\nerc_gdf.geojson
+2026-11-20T09:59:18.271048Z INFO  info   Writing C:\Users\lwilker\Documents\GitHub\SWERVE-common\nerc_gdf\nerc_gdf_mapped.csv
+2026-11-20T09:59:18.396006Z INFO  info Wrote C:\Users\lwilker\Documents\GitHub\SWERVE\info\marsal\info.extended.csv
+2026-11-20T09:59:18.396006Z INFO  info Preparing C:\Users\lwilker\Documents\GitHub\SWERVE\info\marsal\info.extended.json
+2026-11-20T09:59:18.396006Z INFO  info Writing C:\Users\lwilker\Documents\GitHub\SWERVE\info\marsal\info.extended.json
+2026-11-20T10:27:36.104399Z INFO  info    Adding sites for event 2020-07-13 from data source Marsal2021 to info.csv.
+2026-11-20T10:27:36.105405Z WARN  info    Data type GIC not found for source Marsal2021 and event 2020-07-13. Skipping...
+2026-11-20T10:27:36.135523Z WARN  info    Event 2020-07-13 not found for data source Marsal2025. Skipping...
+2026-11-20T10:27:36.136528Z INFO  info    Adding sites for event 2020-07-24 from data source Marsal2021 to info.csv.
+2026-11-20T10:27:36.136528Z WARN  info    Data type GIC not found for source Marsal2021 and event 2020-07-24. Skipping...
+2026-11-20T10:27:36.138878Z WARN  info    Event 2020-07-24 not found for data source Marsal2025. Skipping...
+2026-11-20T10:27:36.138878Z INFO  info    Adding sites for event 2020-08-28 from data source Marsal2021 to info.csv.
+2026-11-20T10:27:36.140345Z WARN  info    Data type GIC not found for source Marsal2021 and event 2020-08-28. Skipping...
+2026-11-20T10:27:36.140969Z WARN  info    Event 2020-08-28 not found for data source Marsal2025. Skipping...
+2026-11-20T10:27:36.141976Z INFO  info    Adding sites for event 2021-03-06 from data source Marsal2021 to info.csv.
+2026-11-20T10:27:36.141976Z WARN  info    Data type GIC not found for source Marsal2021 and event 2021-03-06. Skipping...
+2026-11-20T10:27:36.143487Z WARN  info    Event 2021-03-06 not found for data source Marsal2025. Skipping...
+2026-11-20T10:27:36.143487Z INFO  info    Adding sites for event 2021-03-24 from data source Marsal2021 to info.csv.
+2026-11-20T10:27:36.144497Z WARN  info    Data type GIC not found for source Marsal2021 and event 2021-03-24. Skipping...
+2026-11-20T10:27:36.145694Z WARN  info    Event 2021-03-24 not found for data source Marsal2025. Skipping...
+2026-11-20T10:27:36.145694Z INFO  info    Adding sites for event 2021-04-23 from data source Marsal2021 to info.csv.
+2026-11-20T10:27:36.146707Z WARN  info    Data type GIC not found for source Marsal2021 and event 2021-04-23. Skipping...
+2026-11-20T10:27:36.149754Z WARN  info    Event 2021-04-23 not found for data source Marsal2025. Skipping...
+2026-11-20T10:27:36.151762Z INFO  info    Adding sites for event 2021-05-12 from data source Marsal2021 to info.csv.
+2026-11-20T10:27:36.151762Z WARN  info    Data type GIC not found for source Marsal2021 and event 2021-05-12. Skipping...
+2026-11-20T10:27:36.153272Z INFO  info    Adding sites for event 2021-05-12 from data source Marsal2025 to info.csv.
+2026-11-20T10:27:36.154292Z WARN  info    Data type GIC not found for source Marsal2025 and event 2021-05-12. Skipping...
+2026-11-20T10:27:36.186355Z INFO  info    Adding sites for event 2021-05-26 from data source Marsal2021 to info.csv.
+2026-11-20T10:27:36.187356Z WARN  info    Data type GIC not found for source Marsal2021 and event 2021-05-26. Skipping...
+2026-11-20T10:27:36.187356Z WARN  info    Event 2021-05-26 not found for data source Marsal2025. Skipping...
+2026-11-20T10:27:36.189237Z WARN  info    Event 2021-11-03 not found for data source Marsal2021. Skipping...
+2026-11-20T10:27:36.189237Z INFO  info    Adding sites for event 2021-11-03 from data source Marsal2025 to info.csv.
+2026-11-20T10:27:36.189237Z WARN  info    Data type GIC not found for source Marsal2025 and event 2021-11-03. Skipping...
+2026-11-20T10:27:36.191887Z WARN  info    Event 2022-07-23 not found for data source Marsal2021. Skipping...
+2026-11-20T10:27:36.191887Z INFO  info    Adding sites for event 2022-07-23 from data source Marsal2025 to info.csv.
+2026-11-20T10:27:36.192889Z WARN  info    Data type GIC not found for source Marsal2025 and event 2022-07-23. Skipping...
+2026-11-20T10:27:36.194029Z WARN  info    Event 2023-02-26 not found for data source Marsal2021. Skipping...
+2026-11-20T10:27:36.195496Z INFO  info    Adding sites for event 2023-02-26 from data source Marsal2025 to info.csv.
+2026-11-20T10:27:36.195496Z WARN  info    Data type GIC not found for source Marsal2025 and event 2023-02-26. Skipping...
+2026-11-20T10:27:36.199018Z WARN  info    Event 2023-04-23 not found for data source Marsal2021. Skipping...
+2026-11-20T10:27:36.200546Z INFO  info    Adding sites for event 2023-04-23 from data source Marsal2025 to info.csv.
+2026-11-20T10:27:36.200546Z WARN  info    Data type GIC not found for source Marsal2025 and event 2023-04-23. Skipping...
+2026-11-20T10:27:36.202557Z WARN  info    Event 2023-05-09 not found for data source Marsal2021. Skipping...
+2026-11-20T10:27:36.203558Z INFO  info    Adding sites for event 2023-05-09 from data source Marsal2025 to info.csv.
+2026-11-20T10:27:36.203558Z WARN  info    Data type GIC not found for source Marsal2025 and event 2023-05-09. Skipping...
+2026-11-20T10:27:36.205558Z WARN  info    Event 2023-09-24 not found for data source Marsal2021. Skipping...
+2026-11-20T10:27:36.205558Z INFO  info    Adding sites for event 2023-09-24 from data source Marsal2025 to info.csv.
+2026-11-20T10:27:36.205558Z WARN  info    Data type GIC not found for source Marsal2025 and event 2023-09-24. Skipping...
+2026-11-20T10:27:36.206556Z WARN  info    Event 2024-03-24 not found for data source Marsal2021. Skipping...
+2026-11-20T10:27:36.207558Z INFO  info    Adding sites for event 2024-03-24 from data source Marsal2025 to info.csv.
+2026-11-20T10:27:36.207558Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-03-24. Skipping...
+2026-11-20T10:27:36.209183Z WARN  info    Event 2024-04-19 not found for data source Marsal2021. Skipping...
+2026-11-20T10:27:36.210194Z INFO  info    Adding sites for event 2024-04-19 from data source Marsal2025 to info.csv.
+2026-11-20T10:27:36.210194Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-04-19. Skipping...
+2026-11-20T10:27:36.213205Z WARN  info    Event 2024-05-10 not found for data source Marsal2021. Skipping...
+2026-11-20T10:27:36.213205Z INFO  info    Adding sites for event 2024-05-10 from data source Marsal2025 to info.csv.
+2026-11-20T10:27:36.214204Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-05-10. Skipping...
+2026-11-20T10:27:36.217206Z WARN  info    Event 2024-05-16 not found for data source Marsal2021. Skipping...
+2026-11-20T10:27:36.218203Z INFO  info    Adding sites for event 2024-05-16 from data source Marsal2025 to info.csv.
+2026-11-20T10:27:36.218203Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-05-16. Skipping...
+2026-11-20T10:27:36.219203Z WARN  info    Event 2024-06-07 not found for data source Marsal2021. Skipping...
+2026-11-20T10:27:36.220285Z INFO  info    Adding sites for event 2024-06-07 from data source Marsal2025 to info.csv.
+2026-11-20T10:27:36.220285Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-06-07. Skipping...
+2026-11-20T10:27:36.221915Z WARN  info    Event 2024-06-28 not found for data source Marsal2021. Skipping...
+2026-11-20T10:27:36.222916Z INFO  info    Adding sites for event 2024-06-28 from data source Marsal2025 to info.csv.
+2026-11-20T10:27:36.224002Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-06-28. Skipping...
+2026-11-20T10:27:36.225003Z WARN  info    Event 2024-08-12 not found for data source Marsal2021. Skipping...
+2026-11-20T10:27:36.226002Z INFO  info    Adding sites for event 2024-08-12 from data source Marsal2025 to info.csv.
+2026-11-20T10:27:36.226002Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-08-12. Skipping...
+2026-11-20T10:27:36.227004Z WARN  info    Event 2024-08-17 not found for data source Marsal2021. Skipping...
+2026-11-20T10:27:36.227004Z INFO  info    Adding sites for event 2024-08-17 from data source Marsal2025 to info.csv.
+2026-11-20T10:27:36.228002Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-08-17. Skipping...
+2026-11-20T10:27:36.321698Z INFO  info    Saving info to C:\Users\lwilker\Documents\GitHub\SWERVE\info\marsal\info.csv
+2026-11-20T10:27:36.362841Z INFO  info Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\marsal\info.csv
+2026-11-20T10:27:50.222832Z INFO  info Adding interpolated OTT beta and log10 beta columns to extended info_df
+2026-11-20T10:27:50.222832Z INFO  info   Reading C:\Users\lwilker\Documents\GitHub\SWERVE-common\pulkkinen\waveforms_All.mat
+2026-11-20T10:27:51.869066Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T10:27:51.872848Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T10:27:51.872848Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:27:51.875283Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:27:51.875283Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T10:27:51.876281Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T10:27:51.876281Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:27:51.877284Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:27:51.877284Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T10:27:51.877284Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T10:27:51.878792Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:27:51.879803Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:27:51.880803Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T10:27:51.880803Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T10:27:51.881803Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:27:51.881803Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:27:51.883315Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:27:51.883315Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:27:51.885386Z WARN  info     Warning: Could not interpolate beta for site VIL line at (41.173011333333335,0.4080966666666666)
+2026-11-20T10:27:51.886398Z WARN  info     Warning: Could not interpolate beta for site VIL ref at (41.171434,0.4077203333333333)
+2026-11-20T10:27:51.887398Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T10:27:51.888909Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T10:27:51.889439Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T10:27:51.890449Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T10:27:51.891003Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:27:51.892012Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:27:51.893013Z WARN  info     Warning: Could not interpolate beta for site VIL line at (41.173011333333335,0.4080966666666666)
+2026-11-20T10:27:51.893013Z WARN  info     Warning: Could not interpolate beta for site VIL ref at (41.171434,0.4077203333333333)
+2026-11-20T10:27:51.894392Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T10:27:51.894392Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T10:27:51.895391Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:27:51.896390Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:27:51.897392Z WARN  info     Warning: Could not interpolate beta for site VIL line at (41.173011333333335,0.4080966666666666)
+2026-11-20T10:27:51.898900Z WARN  info     Warning: Could not interpolate beta for site VIL ref at (41.171434,0.4077203333333333)
+2026-11-20T10:27:52.935527Z INFO  info Adding geomagnetic coordinates and alpha to extended info_df
+2026-11-20T10:27:53.287618Z INFO  info Skipping add_sim_site: no measured TVA or NERC sites to match with Bor simulations.
+2026-11-20T10:32:30.938207Z INFO  info    Adding sites for event 2020-07-13 from data source Marsal2021 to info.csv.
+2026-11-20T10:32:30.939236Z WARN  info    Data type GIC not found for source Marsal2021 and event 2020-07-13. Skipping...
+2026-11-20T10:32:30.942770Z WARN  info    Event 2020-07-13 not found for data source Marsal2025. Skipping...
+2026-11-20T10:32:30.942770Z INFO  info    Adding sites for event 2020-07-24 from data source Marsal2021 to info.csv.
+2026-11-20T10:32:30.943766Z WARN  info    Data type GIC not found for source Marsal2021 and event 2020-07-24. Skipping...
+2026-11-20T10:32:30.944767Z WARN  info    Event 2020-07-24 not found for data source Marsal2025. Skipping...
+2026-11-20T10:32:30.944767Z INFO  info    Adding sites for event 2020-08-28 from data source Marsal2021 to info.csv.
+2026-11-20T10:32:30.946592Z WARN  info    Data type GIC not found for source Marsal2021 and event 2020-08-28. Skipping...
+2026-11-20T10:32:30.948292Z WARN  info    Event 2020-08-28 not found for data source Marsal2025. Skipping...
+2026-11-20T10:32:30.956352Z INFO  info    Adding sites for event 2021-03-06 from data source Marsal2021 to info.csv.
+2026-11-20T10:32:30.957879Z WARN  info    Data type GIC not found for source Marsal2021 and event 2021-03-06. Skipping...
+2026-11-20T10:32:30.958896Z WARN  info    Event 2021-03-06 not found for data source Marsal2025. Skipping...
+2026-11-20T10:32:30.960411Z INFO  info    Adding sites for event 2021-03-24 from data source Marsal2021 to info.csv.
+2026-11-20T10:32:30.960411Z WARN  info    Data type GIC not found for source Marsal2021 and event 2021-03-24. Skipping...
+2026-11-20T10:32:30.962431Z WARN  info    Event 2021-03-24 not found for data source Marsal2025. Skipping...
+2026-11-20T10:32:30.963430Z INFO  info    Adding sites for event 2021-04-23 from data source Marsal2021 to info.csv.
+2026-11-20T10:32:30.963430Z WARN  info    Data type GIC not found for source Marsal2021 and event 2021-04-23. Skipping...
+2026-11-20T10:32:30.964428Z WARN  info    Event 2021-04-23 not found for data source Marsal2025. Skipping...
+2026-11-20T10:32:30.967510Z INFO  info    Adding sites for event 2021-05-12 from data source Marsal2021 to info.csv.
+2026-11-20T10:32:30.969322Z WARN  info    Data type GIC not found for source Marsal2021 and event 2021-05-12. Skipping...
+2026-11-20T10:32:30.973363Z INFO  info    Adding sites for event 2021-05-12 from data source Marsal2025 to info.csv.
+2026-11-20T10:32:30.974376Z WARN  info    Data type GIC not found for source Marsal2025 and event 2021-05-12. Skipping...
+2026-11-20T10:32:30.975889Z INFO  info    Adding sites for event 2021-05-26 from data source Marsal2021 to info.csv.
+2026-11-20T10:32:30.977448Z WARN  info    Data type GIC not found for source Marsal2021 and event 2021-05-26. Skipping...
+2026-11-20T10:32:30.980762Z WARN  info    Event 2021-05-26 not found for data source Marsal2025. Skipping...
+2026-11-20T10:32:30.982780Z WARN  info    Event 2021-11-03 not found for data source Marsal2021. Skipping...
+2026-11-20T10:32:30.984103Z INFO  info    Adding sites for event 2021-11-03 from data source Marsal2025 to info.csv.
+2026-11-20T10:32:30.986663Z WARN  info    Data type GIC not found for source Marsal2025 and event 2021-11-03. Skipping...
+2026-11-20T10:32:30.991365Z WARN  info    Event 2022-07-23 not found for data source Marsal2021. Skipping...
+2026-11-20T10:32:30.992326Z INFO  info    Adding sites for event 2022-07-23 from data source Marsal2025 to info.csv.
+2026-11-20T10:32:30.992841Z WARN  info    Data type GIC not found for source Marsal2025 and event 2022-07-23. Skipping...
+2026-11-20T10:32:30.996025Z WARN  info    Event 2023-02-26 not found for data source Marsal2021. Skipping...
+2026-11-20T10:32:30.999214Z INFO  info    Adding sites for event 2023-02-26 from data source Marsal2025 to info.csv.
+2026-11-20T10:32:31.001263Z WARN  info    Data type GIC not found for source Marsal2025 and event 2023-02-26. Skipping...
+2026-11-20T10:32:31.003932Z WARN  info    Event 2023-04-23 not found for data source Marsal2021. Skipping...
+2026-11-20T10:32:31.006068Z INFO  info    Adding sites for event 2023-04-23 from data source Marsal2025 to info.csv.
+2026-11-20T10:32:31.006068Z WARN  info    Data type GIC not found for source Marsal2025 and event 2023-04-23. Skipping...
+2026-11-20T10:32:31.009101Z WARN  info    Event 2023-05-09 not found for data source Marsal2021. Skipping...
+2026-11-20T10:32:31.010011Z INFO  info    Adding sites for event 2023-05-09 from data source Marsal2025 to info.csv.
+2026-11-20T10:32:31.010524Z WARN  info    Data type GIC not found for source Marsal2025 and event 2023-05-09. Skipping...
+2026-11-20T10:32:31.012542Z WARN  info    Event 2023-09-24 not found for data source Marsal2021. Skipping...
+2026-11-20T10:32:31.013546Z INFO  info    Adding sites for event 2023-09-24 from data source Marsal2025 to info.csv.
+2026-11-20T10:32:31.015027Z WARN  info    Data type GIC not found for source Marsal2025 and event 2023-09-24. Skipping...
+2026-11-20T10:32:31.018201Z WARN  info    Event 2024-03-24 not found for data source Marsal2021. Skipping...
+2026-11-20T10:32:31.020393Z INFO  info    Adding sites for event 2024-03-24 from data source Marsal2025 to info.csv.
+2026-11-20T10:32:31.023923Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-03-24. Skipping...
+2026-11-20T10:32:31.028284Z WARN  info    Event 2024-04-19 not found for data source Marsal2021. Skipping...
+2026-11-20T10:32:31.028284Z INFO  info    Adding sites for event 2024-04-19 from data source Marsal2025 to info.csv.
+2026-11-20T10:32:31.030296Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-04-19. Skipping...
+2026-11-20T10:32:31.032821Z WARN  info    Event 2024-05-10 not found for data source Marsal2021. Skipping...
+2026-11-20T10:32:31.033823Z INFO  info    Adding sites for event 2024-05-10 from data source Marsal2025 to info.csv.
+2026-11-20T10:32:31.035985Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-05-10. Skipping...
+2026-11-20T10:32:31.040681Z WARN  info    Event 2024-05-16 not found for data source Marsal2021. Skipping...
+2026-11-20T10:32:31.041700Z INFO  info    Adding sites for event 2024-05-16 from data source Marsal2025 to info.csv.
+2026-11-20T10:32:31.041700Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-05-16. Skipping...
+2026-11-20T10:32:31.045131Z WARN  info    Event 2024-06-07 not found for data source Marsal2021. Skipping...
+2026-11-20T10:32:31.045131Z INFO  info    Adding sites for event 2024-06-07 from data source Marsal2025 to info.csv.
+2026-11-20T10:32:31.046127Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-06-07. Skipping...
+2026-11-20T10:32:31.048283Z WARN  info    Event 2024-06-28 not found for data source Marsal2021. Skipping...
+2026-11-20T10:32:31.049282Z INFO  info    Adding sites for event 2024-06-28 from data source Marsal2025 to info.csv.
+2026-11-20T10:32:31.049282Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-06-28. Skipping...
+2026-11-20T10:32:31.056278Z WARN  info    Event 2024-08-12 not found for data source Marsal2021. Skipping...
+2026-11-20T10:32:31.056794Z INFO  info    Adding sites for event 2024-08-12 from data source Marsal2025 to info.csv.
+2026-11-20T10:32:31.056794Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-08-12. Skipping...
+2026-11-20T10:32:31.060520Z WARN  info    Event 2024-08-17 not found for data source Marsal2021. Skipping...
+2026-11-20T10:32:31.061540Z INFO  info    Adding sites for event 2024-08-17 from data source Marsal2025 to info.csv.
+2026-11-20T10:32:31.061540Z WARN  info    Data type GIC not found for source Marsal2025 and event 2024-08-17. Skipping...
+2026-11-20T10:32:31.115605Z INFO  info    Saving info to C:\Users\lwilker\Documents\GitHub\SWERVE\info\marsal\info.csv
+2026-11-20T10:32:31.126802Z INFO  info Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\marsal\info.csv
+2026-11-20T10:32:32.215932Z INFO  info Adding interpolated OTT beta and log10 beta columns to extended info_df
+2026-11-20T10:32:32.217908Z INFO  info   Reading C:\Users\lwilker\Documents\GitHub\SWERVE-common\pulkkinen\waveforms_All.mat
+2026-11-20T10:32:34.446756Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T10:32:34.448772Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T10:32:34.450290Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:32:34.450290Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:32:34.451308Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T10:32:34.452305Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T10:32:34.452305Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:32:34.453302Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:32:34.453819Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T10:32:34.454832Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T10:32:34.454832Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:32:34.455835Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:32:34.456348Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T10:32:34.458258Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T10:32:34.459274Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:32:34.460790Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:32:34.461808Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:32:34.462811Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:32:34.462811Z WARN  info     Warning: Could not interpolate beta for site VIL line at (41.173011333333335,0.4080966666666666)
+2026-11-20T10:32:34.463808Z WARN  info     Warning: Could not interpolate beta for site VIL ref at (41.171434,0.4077203333333333)
+2026-11-20T10:32:34.464806Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T10:32:34.465806Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T10:32:34.466834Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T10:32:34.468853Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T10:32:34.471388Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:32:34.471388Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:32:34.473392Z WARN  info     Warning: Could not interpolate beta for site VIL line at (41.173011333333335,0.4080966666666666)
+2026-11-20T10:32:34.473906Z WARN  info     Warning: Could not interpolate beta for site VIL ref at (41.171434,0.4077203333333333)
+2026-11-20T10:32:34.474925Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T10:32:34.476442Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T10:32:34.477462Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T10:32:34.479272Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T10:32:34.480786Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:32:34.481804Z WARN  info     Warning: Could not interpolate beta for site VIL line at (41.173011333333335,0.4080966666666666)
+2026-11-20T10:32:34.482803Z WARN  info     Warning: Could not interpolate beta for site VIL ref at (41.171434,0.4077203333333333)
+2026-11-20T10:32:34.484802Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T10:32:34.486309Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T10:32:34.487319Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:32:34.488335Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:32:34.489349Z WARN  info     Warning: Could not interpolate beta for site VIL line at (41.173011333333335,0.4080966666666666)
+2026-11-20T10:32:34.490861Z WARN  info     Warning: Could not interpolate beta for site VIL ref at (41.171434,0.4077203333333333)
+2026-11-20T10:32:34.491373Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T10:32:34.492394Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T10:32:34.493395Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T10:32:34.494393Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T10:32:34.494393Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T10:32:34.495908Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T10:32:34.500271Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T10:32:34.502811Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T10:32:34.504323Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T10:32:34.505239Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T10:32:34.505752Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:32:34.506266Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:32:34.507286Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T10:32:34.508165Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T10:32:34.509183Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T10:32:34.510182Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T10:32:34.511305Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:32:34.511305Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:32:34.512323Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T10:32:34.512323Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T10:32:34.513323Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T10:32:34.520564Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T10:32:34.521584Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T10:32:34.522582Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T10:32:34.522582Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:32:34.523583Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:32:34.524583Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T10:32:34.526095Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T10:32:34.527114Z WARN  info     Warning: Could not interpolate beta for site LUC line at (37.04995133333333,-2.1819095)
+2026-11-20T10:32:34.528133Z WARN  info     Warning: Could not interpolate beta for site LUC ref at (37.047449,-2.1840116666666667)
+2026-11-20T10:32:34.529130Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T10:32:34.531705Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T10:32:34.534779Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:32:34.538166Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:32:34.540182Z WARN  info     Warning: Could not interpolate beta for site CHI line at (40.167025333333335,-3.4283451666666664)
+2026-11-20T10:32:34.542713Z WARN  info     Warning: Could not interpolate beta for site CHI ref at (40.169217,-3.4229776666666667)
+2026-11-20T10:32:34.544713Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T10:32:34.548218Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T10:32:34.553310Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T10:32:34.554821Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T10:32:34.555830Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:32:34.555830Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:32:34.555830Z WARN  info     Warning: Could not interpolate beta for site CHI line at (40.167025333333335,-3.4283451666666664)
+2026-11-20T10:32:34.558191Z WARN  info     Warning: Could not interpolate beta for site CHI ref at (40.169217,-3.4229776666666667)
+2026-11-20T10:32:34.558191Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T10:32:34.559207Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T10:32:34.559207Z WARN  info     Warning: Could not interpolate beta for site MNR line at (39.90542883333333,4.1837785)
+2026-11-20T10:32:34.560718Z WARN  info     Warning: Could not interpolate beta for site MNR ref at (39.903235333333335,4.181145666666667)
+2026-11-20T10:32:34.561733Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T10:32:34.561733Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T10:32:34.562742Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:32:34.564066Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:32:34.564066Z WARN  info     Warning: Could not interpolate beta for site CHI line at (40.167025333333335,-3.4283451666666664)
+2026-11-20T10:32:34.565089Z WARN  info     Warning: Could not interpolate beta for site CHI ref at (40.169217,-3.4229776666666667)
+2026-11-20T10:32:34.568618Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T10:32:34.570628Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T10:32:34.571141Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T10:32:34.572536Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T10:32:34.572536Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:32:34.573556Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:32:34.573556Z WARN  info     Warning: Could not interpolate beta for site CHI line at (40.167025333333335,-3.4283451666666664)
+2026-11-20T10:32:34.574572Z WARN  info     Warning: Could not interpolate beta for site CHI ref at (40.169217,-3.4229776666666667)
+2026-11-20T10:32:34.574572Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T10:32:34.574572Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T10:32:34.576084Z WARN  info     Warning: Could not interpolate beta for site MAS line at (41.175077,0.3272508333333333)
+2026-11-20T10:32:34.576084Z WARN  info     Warning: Could not interpolate beta for site MAS ref at (41.173462666666666,0.3259615)
+2026-11-20T10:32:34.577100Z WARN  info     Warning: Could not interpolate beta for site MNR line at (39.90542883333333,4.1837785)
+2026-11-20T10:32:34.577100Z WARN  info     Warning: Could not interpolate beta for site MNR ref at (39.903235333333335,4.181145666666667)
+2026-11-20T10:32:34.578118Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T10:32:34.579122Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T10:32:34.579122Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:32:34.579122Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:32:34.580635Z WARN  info     Warning: Could not interpolate beta for site MAS line at (41.175077,0.3272508333333333)
+2026-11-20T10:32:34.580635Z WARN  info     Warning: Could not interpolate beta for site MAS ref at (41.173462666666666,0.3259615)
+2026-11-20T10:32:34.581655Z WARN  info     Warning: Could not interpolate beta for site MAS line at (41.175077,0.3272508333333333)
+2026-11-20T10:32:34.581655Z WARN  info     Warning: Could not interpolate beta for site MAS ref at (41.173462666666666,0.3259615)
+2026-11-20T10:32:34.582997Z WARN  info     Warning: Could not interpolate beta for site MAS line at (41.175077,0.3272508333333333)
+2026-11-20T10:32:34.584940Z WARN  info     Warning: Could not interpolate beta for site MAS ref at (41.173462666666666,0.3259615)
+2026-11-20T10:32:34.585959Z WARN  info     Warning: Could not interpolate beta for site CHI line at (40.167025333333335,-3.4283451666666664)
+2026-11-20T10:32:34.587585Z WARN  info     Warning: Could not interpolate beta for site CHI ref at (40.169217,-3.4229776666666667)
+2026-11-20T10:32:34.588609Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T10:32:34.588609Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T10:32:34.589623Z WARN  info     Warning: Could not interpolate beta for site MAS line at (41.175077,0.3272508333333333)
+2026-11-20T10:32:34.589623Z WARN  info     Warning: Could not interpolate beta for site MAS ref at (41.173462666666666,0.3259615)
+2026-11-20T10:32:34.591136Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T10:32:34.591136Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T10:32:34.592151Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:32:34.593151Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:32:34.593151Z WARN  info     Warning: Could not interpolate beta for site CHI line at (40.167025333333335,-3.4283451666666664)
+2026-11-20T10:32:34.593151Z WARN  info     Warning: Could not interpolate beta for site CHI ref at (40.169217,-3.4229776666666667)
+2026-11-20T10:32:34.594648Z WARN  info     Warning: Could not interpolate beta for site CUL line at (40.30739616666666,-0.1113748333333333)
+2026-11-20T10:32:34.594648Z WARN  info     Warning: Could not interpolate beta for site CUL ref at (40.30804633333333,-0.108697)
+2026-11-20T10:32:34.594648Z WARN  info     Warning: Could not interpolate beta for site MAS line at (41.175077,0.3272508333333333)
+2026-11-20T10:32:34.597179Z WARN  info     Warning: Could not interpolate beta for site MAS ref at (41.173462666666666,0.3259615)
+2026-11-20T10:32:34.597690Z WARN  info     Warning: Could not interpolate beta for site SAN line at (41.873913,1.3325198333333337)
+2026-11-20T10:32:34.598708Z WARN  info     Warning: Could not interpolate beta for site SAN ref at (41.87557733333333,1.3344913333333333)
+2026-11-20T10:32:34.600228Z WARN  info     Warning: Could not interpolate beta for site TRA line at (40.52591116666667,0.2636231666666667)
+2026-11-20T10:32:34.601710Z WARN  info     Warning: Could not interpolate beta for site TRA ref at (40.527670666666666,0.2610621666666666)
+2026-11-20T10:32:34.744712Z INFO  info Adding geomagnetic coordinates and alpha to extended info_df
+2026-11-20T10:32:36.151174Z INFO  info Skipping add_sim_site: no measured TVA or NERC sites to match with Bor simulations.
+2026-11-20T10:32:38.553791Z INFO  info Adding nearest voltage to extended info_df
+2026-11-20T10:32:50.629232Z INFO  info Skipping nearest voltage: sites outside of CONUS.
+2026-11-20T10:32:50.631752Z INFO  info   Reading C:\Users\lwilker\Documents\GitHub\SWERVE-common\nerc_gdf\nerc_gdf.geojson
+2026-11-20T10:32:53.229061Z INFO  info   Writing C:\Users\lwilker\Documents\GitHub\SWERVE-common\nerc_gdf\nerc_gdf_mapped.csv
+2026-11-20T10:32:53.381475Z INFO  info Wrote C:\Users\lwilker\Documents\GitHub\SWERVE\info\marsal\info.extended.csv
+2026-11-20T10:32:53.382474Z INFO  info Preparing C:\Users\lwilker\Documents\GitHub\SWERVE\info\marsal\info.extended.json
+2026-11-20T10:32:53.403590Z INFO  info Writing C:\Users\lwilker\Documents\GitHub\SWERVE\info\marsal\info.extended.json

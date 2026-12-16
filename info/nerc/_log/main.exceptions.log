@@ -30,3 +30,47 @@ Traceback (most recent call last):
                                                    ~~~~^^^^^^^^^^^
 IndexError: invalid index to scalar variable.
 
+[2026-12-01T18:25:44.499159Z] Uncaught exception
+Traceback (most recent call last):
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\main.py", line 65, in <module>
+    site_plot(sid, event, data[event][sid], data_types=data_types, logger=logger, show_plots=show_plots)
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\plot\site_plot.py", line 118, in site_plot
+    plots = _plot_measured_original_vs_modified(data[data_type][data_class][data_source], sid, show_plots=show_plots)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\plot\site_plot.py", line 342, in _plot_measured_original_vs_modified
+    output_figure = _plot_stack(original, modified, **kwargs)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\plot\site_plot.py", line 418, in _plot_stack
+    axes.plot(data2[source]['time'], data2[source]['data'][:, j], **kwargs2) #TODO: fix issue w time for Bx, By, Bz
+                                     ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+IndexError: too many indices for array: array is 1-dimensional, but 2 were indexed
+
+[2026-12-01T19:47:32.281531Z] Uncaught exception
+Traceback (most recent call last):
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\main.py", line 61, in <module>
+    stats[event][sid] = site_stats(sid, data[event][sid], data_types=data_types, logger=logger)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\site_stats.py", line 28, in site_stats
+    stats = _stats(data_modified, data_time, logger)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\site_stats.py", line 99, in _stats
+    'min': np.nanmin(data_meas, axis=0),
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lwilker\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\numpy\lib\_nanfunctions_impl.py", line 356, in nanmin
+    res = np.fmin.reduce(a, axis=axis, out=out, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: zero-size array to reduction operation fmin which has no identity
+
+[2026-12-02T18:48:25.722812Z] Uncaught exception
+Traceback (most recent call last):
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\main.py", line 54, in <module>
+    data[event][sid] = site_read(sid, event, data_types=data_types, logger=logger, reparse=reparse, add_errors=add_errors)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\read\site_read.py", line 173, in site_read
+    data_filtered, site_info[data_type][data_class][data_source]['automated_error'], corrections = filter(orig, start, stop, logger=logger)
+                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\filter.py", line 68, in filter
+    if std_negative/std_positive < 0.5:
+       ~~~~~~~~~~~~^~~~~~~~~~~~~
+ZeroDivisionError: float division by zero
+

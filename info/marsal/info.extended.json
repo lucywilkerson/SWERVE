@@ -1,66 +1,34 @@
 {
-  "LUC line": {
-    "DMM": {
-      "measured": {
-        "Marsal2021": {
-          "LUC line": {
-            "geo_lat": 37.04995133333333,
-            "geo_lon": -2.1819095,
-            "event": "2020-07-24",
-            "manual_error": NaN,
-            "interpolated_beta": NaN,
-            "log10_beta": NaN,
-            "mag_lat": 39.63523498352263,
-            "mag_lon": 77.65069788265116,
-            "alpha": 0.0953974666533293,
-            "nearest_volt": NaN,
-            "power_pool": NaN,
-            "US_region": NaN
-          }
-        }
-      }
-    }
-  },
-  "LUC ref": {
-    "DMM": {
-      "measured": {
-        "Marsal2021": {
-          "LUC ref": {
-            "geo_lat": 37.047449,
-            "geo_lon": -2.1840116666666667,
-            "event": "2020-07-24",
-            "manual_error": NaN,
-            "interpolated_beta": NaN,
-            "log10_beta": NaN,
-            "mag_lat": 39.63311775885773,
-            "mag_lon": 77.6479147737831,
-            "alpha": 0.0953742420258426,
-            "nearest_volt": NaN,
-            "power_pool": NaN,
-            "US_region": NaN
-          }
-        }
-      }
-    }
-  },
   "SAN line": {
     "DMM": {
       "measured": {
         "Marsal2021": {
-          "SAN line": {
-            "geo_lat": 41.873913,
-            "geo_lon": 1.3325198333333337,
-            "event": "2021-05-26",
-            "manual_error": NaN,
-            "interpolated_beta": NaN,
-            "log10_beta": NaN,
-            "mag_lat": 43.78493363734111,
-            "mag_lon": 82.50601000197399,
-            "alpha": 0.1537406925039018,
-            "nearest_volt": NaN,
-            "power_pool": NaN,
-            "US_region": NaN
-          }
+          "geo_lat": 41.873913,
+          "geo_lon": 1.3325198333333337,
+          "event": "2021-05-26",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 43.78493363734111,
+          "mag_lon": 82.50601000197399,
+          "alpha": 0.1537406925039018,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
+        },
+        "Marsal2025": {
+          "geo_lat": 41.873913,
+          "geo_lon": 1.3325198333333337,
+          "event": "2024-08-17",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 43.76794862364006,
+          "mag_lon": 82.32906389532381,
+          "alpha": 0.1534406875022692,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
         }
       }
     }
@@ -69,20 +37,32 @@
     "DMM": {
       "measured": {
         "Marsal2021": {
-          "SAN ref": {
-            "geo_lat": 41.87557733333333,
-            "geo_lon": 1.3344913333333333,
-            "event": "2021-05-26",
-            "manual_error": NaN,
-            "interpolated_beta": NaN,
-            "log10_beta": NaN,
-            "mag_lat": 43.786241355842,
-            "mag_lon": 82.5084936169523,
-            "alpha": 0.153763814940534,
-            "nearest_volt": NaN,
-            "power_pool": NaN,
-            "US_region": NaN
-          }
+          "geo_lat": 41.87557733333333,
+          "geo_lon": 1.3344913333333333,
+          "event": "2021-05-26",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 43.786241355842,
+          "mag_lon": 82.5084936169523,
+          "alpha": 0.153763814940534,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
+        },
+        "Marsal2025": {
+          "geo_lat": 41.87557733333333,
+          "geo_lon": 1.3344913333333333,
+          "event": "2024-08-17",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 43.76926320374748,
+          "mag_lon": 82.33153984707532,
+          "alpha": 0.1534638859144326,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
         }
       }
     }
@@ -91,20 +71,32 @@
     "DMM": {
       "measured": {
         "Marsal2021": {
-          "TRA line": {
-            "geo_lat": 40.52591116666667,
-            "geo_lon": 0.2636231666666667,
-            "event": "2021-03-06",
-            "manual_error": NaN,
-            "interpolated_beta": NaN,
-            "log10_beta": NaN,
-            "mag_lat": 42.641167806599725,
-            "mag_lon": 81.04478616558757,
-            "alpha": 0.1347921952090004,
-            "nearest_volt": NaN,
-            "power_pool": NaN,
-            "US_region": NaN
-          }
+          "geo_lat": 40.52591116666667,
+          "geo_lon": 0.2636231666666667,
+          "event": "2021-05-26",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 42.63972737521705,
+          "mag_lon": 81.03302091353714,
+          "alpha": 0.1347698687837996,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
+        },
+        "Marsal2025": {
+          "geo_lat": 40.52591116666667,
+          "geo_lon": 0.2636231666666667,
+          "event": "2024-08-17",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 42.618681505432285,
+          "mag_lon": 80.86249886215312,
+          "alpha": 0.1344440830408054,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
         }
       }
     }
@@ -113,20 +105,100 @@
     "DMM": {
       "measured": {
         "Marsal2021": {
-          "TRA ref": {
-            "geo_lat": 40.527670666666666,
-            "geo_lon": 0.2610621666666666,
-            "event": "2021-03-06",
-            "manual_error": NaN,
-            "interpolated_beta": NaN,
-            "log10_beta": NaN,
-            "mag_lat": 42.64329872907063,
-            "mag_lon": 81.04270469473433,
-            "alpha": 0.1348252309041665,
-            "nearest_volt": NaN,
-            "power_pool": NaN,
-            "US_region": NaN
-          }
+          "geo_lat": 40.527670666666666,
+          "geo_lon": 0.2610621666666666,
+          "event": "2021-05-26",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 42.64185790052433,
+          "mag_lon": 81.03093873967651,
+          "alpha": 0.1348028928501062,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
+        },
+        "Marsal2025": {
+          "geo_lat": 40.527670666666666,
+          "geo_lon": 0.2610621666666666,
+          "event": "2024-08-17",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 42.62080627309707,
+          "mag_lon": 80.86040655179708,
+          "alpha": 0.1344769382353391,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
+        }
+      }
+    }
+  },
+  "LUC line": {
+    "DMM": {
+      "measured": {
+        "Marsal2021": {
+          "geo_lat": 37.04995133333333,
+          "geo_lon": -2.1819095,
+          "event": "2021-05-12",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 39.62775967594924,
+          "mag_lon": 77.61253508588919,
+          "alpha": 0.0953154924717853,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
+        },
+        "Marsal2025": {
+          "geo_lat": 37.04995133333333,
+          "geo_lon": -2.1819095,
+          "event": "2023-05-09",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 39.60906586876025,
+          "mag_lon": 77.5174071445829,
+          "alpha": 0.0951108044830755,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
+        }
+      }
+    }
+  },
+  "LUC ref": {
+    "DMM": {
+      "measured": {
+        "Marsal2021": {
+          "geo_lat": 37.047449,
+          "geo_lon": -2.1840116666666667,
+          "event": "2021-05-12",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 39.6256405695949,
+          "mag_lon": 77.6097546931509,
+          "alpha": 0.095292267180307,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
+        },
+        "Marsal2025": {
+          "geo_lat": 37.047449,
+          "geo_lon": -2.1840116666666667,
+          "event": "2023-05-09",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 39.60694208935613,
+          "mag_lon": 77.51463351800759,
+          "alpha": 0.0950875779672687,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
         }
       }
     }
@@ -135,20 +207,32 @@
     "DMM": {
       "measured": {
         "Marsal2021": {
-          "VIL line": {
-            "geo_lat": 41.173011333333335,
-            "geo_lon": 0.4080966666666666,
-            "event": "2021-05-26",
-            "manual_error": NaN,
-            "interpolated_beta": NaN,
-            "log10_beta": NaN,
-            "mag_lat": 43.248935587426764,
-            "mag_lon": 81.36638250861465,
-            "alpha": 0.1445503070377846,
-            "nearest_volt": NaN,
-            "power_pool": NaN,
-            "US_region": NaN
-          }
+          "geo_lat": 41.173011333333335,
+          "geo_lon": 0.4080966666666666,
+          "event": "2021-05-26",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 43.248935587426764,
+          "mag_lon": 81.36638250861465,
+          "alpha": 0.1445503070377846,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
+        },
+        "Marsal2025": {
+          "geo_lat": 41.173011333333335,
+          "geo_lon": 0.4080966666666666,
+          "event": "2021-05-12",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 43.24917610196297,
+          "mag_lon": 81.36847605234263,
+          "alpha": 0.1445543052348342,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
         }
       }
     }
@@ -157,20 +241,192 @@
     "DMM": {
       "measured": {
         "Marsal2021": {
-          "VIL ref": {
-            "geo_lat": 41.171434,
-            "geo_lon": 0.4077203333333333,
-            "event": "2021-05-26",
-            "manual_error": NaN,
-            "interpolated_beta": NaN,
-            "log10_beta": NaN,
-            "mag_lat": 43.24745491061518,
-            "mag_lon": 81.36554086831536,
-            "alpha": 0.1445256954201607,
-            "nearest_volt": NaN,
-            "power_pool": NaN,
-            "US_region": NaN
-          }
+          "geo_lat": 41.171434,
+          "geo_lon": 0.4077203333333333,
+          "event": "2021-05-26",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 43.24745491061518,
+          "mag_lon": 81.36554086831536,
+          "alpha": 0.1445256954201607,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
+        },
+        "Marsal2025": {
+          "geo_lat": 41.171434,
+          "geo_lon": 0.4077203333333333,
+          "event": "2021-05-12",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 43.24769545320689,
+          "mag_lon": 81.367634315696,
+          "alpha": 0.1445296934027719,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
+        }
+      }
+    }
+  },
+  "CUL line": {
+    "DMM": {
+      "measured": {
+        "Marsal2025": {
+          "geo_lat": 40.30739616666666,
+          "geo_lon": -0.1113748333333333,
+          "event": "2024-08-17",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 42.46393303222358,
+          "mag_lon": 80.42204475703844,
+          "alpha": 0.1320726696437369,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
+        }
+      }
+    }
+  },
+  "CUL ref": {
+    "DMM": {
+      "measured": {
+        "Marsal2025": {
+          "geo_lat": 40.30804633333333,
+          "geo_lon": -0.108697,
+          "event": "2024-08-17",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 42.46414785470704,
+          "mag_lon": 80.42493518940148,
+          "alpha": 0.1320759324846127,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
+        }
+      }
+    }
+  },
+  "CHI line": {
+    "DMM": {
+      "measured": {
+        "Marsal2025": {
+          "geo_lat": 40.167025333333335,
+          "geo_lon": -3.4283451666666664,
+          "event": "2024-08-17",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 42.84553816484343,
+          "mag_lon": 77.01305051979422,
+          "alpha": 0.1379976821438365,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
+        }
+      }
+    }
+  },
+  "CHI ref": {
+    "DMM": {
+      "measured": {
+        "Marsal2025": {
+          "geo_lat": 40.169217,
+          "geo_lon": -3.4229776666666667,
+          "event": "2024-08-17",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 42.84684937212234,
+          "mag_lon": 77.0191359915107,
+          "alpha": 0.1380184922227705,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
+        }
+      }
+    }
+  },
+  "MNR line": {
+    "DMM": {
+      "measured": {
+        "Marsal2025": {
+          "geo_lat": 39.90542883333333,
+          "geo_lon": 4.1837785,
+          "event": "2024-05-10",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 41.39214599020195,
+          "mag_lon": 84.64449824345853,
+          "alpha": 0.1167572261524719,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
+        }
+      }
+    }
+  },
+  "MNR ref": {
+    "DMM": {
+      "measured": {
+        "Marsal2025": {
+          "geo_lat": 39.903235333333335,
+          "geo_lon": 4.181145666666667,
+          "event": "2024-05-10",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 41.39041908589864,
+          "mag_lon": 84.64125819986509,
+          "alpha": 0.1167340411707743,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
+        }
+      }
+    }
+  },
+  "MAS line": {
+    "DMM": {
+      "measured": {
+        "Marsal2025": {
+          "geo_lat": 41.175077,
+          "geo_lon": 0.3272508333333333,
+          "event": "2024-08-17",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 43.243572236635146,
+          "mag_lon": 81.11152909778153,
+          "alpha": 0.1444611780169237,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
+        }
+      }
+    }
+  },
+  "MAS ref": {
+    "DMM": {
+      "measured": {
+        "Marsal2025": {
+          "geo_lat": 41.173462666666666,
+          "geo_lon": 0.3259615,
+          "event": "2024-08-17",
+          "manual_error": NaN,
+          "interpolated_beta": NaN,
+          "log10_beta": NaN,
+          "mag_lat": 43.24219698109889,
+          "mag_lon": 81.1097622217218,
+          "alpha": 0.1444383326545118,
+          "nearest_volt": NaN,
+          "power_pool": NaN,
+          "US_region": NaN
         }
       }
     }

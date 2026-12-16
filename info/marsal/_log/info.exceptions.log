@@ -156,3 +156,21 @@ Traceback (most recent call last):
                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 AttributeError: 'str' object has no attribute 'iterdir'
 
+[2026-11-20T14:52:44.362360Z] Uncaught exception
+Traceback (most recent call last):
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\info.py", line 700, in <module>
+    add_sim_site(info_df, CONFIG['files']['bor']['sim_file'], update_csv=False)
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\info.py", line 202, in add_sim_site
+    tva_lat = tva_match['geo_lat'].values[0]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: index 0 is out of bounds for axis 0 with size 0
+
+[2026-11-20T14:52:44.366624Z] Uncaught exception
+Traceback (most recent call last):
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\info.py", line 700, in <module>
+    add_sim_site(info_df, CONFIG['files']['bor']['sim_file'], update_csv=False)
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\info.py", line 202, in add_sim_site
+    tva_lat = tva_match['geo_lat'].values[0]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: index 0 is out of bounds for axis 0 with size 0
+
