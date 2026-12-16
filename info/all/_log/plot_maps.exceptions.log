@@ -396,3 +396,14 @@ Traceback (most recent call last):
     raise ValueError("'bboxes' cannot be empty")
 ValueError: 'bboxes' cannot be empty
 
+[2026-12-05T21:08:29.082473Z] Uncaught exception
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\plot\plot_maps.py", line 538, in <module>
+    location_map(class_df, extent, 2, out_dir, f'{data_class}_locations',
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\plot\plot_maps.py", line 190, in location_map
+    for inset_ax in (inset_ax_us):
+                     ^^^^^^^^^^^
+TypeError: 'GeoAxes' object is not iterable
+

@@ -1277,3 +1277,327 @@
 2026-11-13T16:09:14.791537Z INFO  plot_maps Number of unique sites for calculated: 85
 2026-11-13T16:09:15.049763Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
 2026-11-13T16:09:15.896904Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-11-17T11:55:53.728734Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-11-17T11:55:53.863338Z INFO  plot_maps Number of unique sites for measured: 785
+2026-11-17T11:55:56.278261Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-11-17T11:56:06.993184Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-11-17T11:56:10.408863Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-11-17T11:56:10.667883Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-11-17T11:56:11.398869Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-11-17T16:00:27.270290Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-11-17T16:00:27.608216Z INFO  plot_maps Number of unique sites for measured: 785
+2026-11-17T16:00:32.068667Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-11-17T16:00:56.115009Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-11-17T16:01:03.067530Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-11-17T16:01:03.727661Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-11-17T16:01:05.365002Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-11-17T16:02:12.822084Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-11-17T16:02:13.009741Z INFO  plot_maps Number of unique sites for measured: 785
+2026-11-17T16:02:14.951604Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-11-17T16:02:37.873821Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-11-17T16:02:41.105086Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-11-17T16:02:41.765944Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-11-17T16:02:43.404916Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-11-17T16:03:40.566149Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-11-17T16:03:40.912455Z INFO  plot_maps Number of unique sites for measured: 785
+2026-11-17T16:03:43.344924Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-11-17T16:04:10.872190Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-11-17T16:04:15.472014Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-11-17T16:04:16.075709Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-11-17T16:04:18.242388Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-11-17T16:05:15.930276Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-11-17T16:05:16.188369Z INFO  plot_maps Number of unique sites for measured: 785
+2026-11-17T16:05:18.313483Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-11-17T16:05:41.918939Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-11-17T16:05:45.143421Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-11-17T16:05:45.650865Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-11-17T16:05:47.719717Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-11-17T16:06:58.673908Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-11-17T16:06:58.876539Z INFO  plot_maps Number of unique sites for measured: 785
+2026-11-17T16:07:01.127117Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-11-17T16:07:27.024173Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-11-17T16:07:30.756013Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-11-17T16:07:31.303763Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-11-17T16:07:33.248938Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-11-17T16:08:26.347851Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-11-17T16:08:26.690437Z INFO  plot_maps Number of unique sites for measured: 785
+2026-11-17T16:08:29.262583Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-11-17T16:09:03.588839Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-11-17T16:09:08.351123Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-11-17T16:09:09.105323Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-11-17T16:09:11.523438Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-11-17T16:12:11.430711Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-11-17T16:12:11.700199Z INFO  plot_maps Number of unique sites for measured: 785
+2026-11-17T16:12:14.185740Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-11-17T16:12:41.321617Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-11-17T16:12:44.428698Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-11-17T16:12:45.064013Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-11-17T16:12:47.158307Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-11-17T17:27:14.455542Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-11-17T17:27:14.692391Z INFO  plot_maps Number of unique sites for measured: 785
+2026-11-17T17:27:17.319118Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-11-17T17:27:34.176710Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-11-17T17:27:37.700003Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-11-17T17:27:37.938508Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-11-17T17:27:38.798435Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-11-17T17:29:16.262531Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-11-17T17:29:16.359451Z INFO  plot_maps Number of unique sites for measured: 785
+2026-11-17T17:29:17.146122Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-11-17T17:29:26.662783Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-11-17T17:29:27.892750Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-11-17T17:29:28.235077Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-11-17T17:29:28.860728Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-11-17T17:31:37.053635Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-11-17T17:31:37.204083Z INFO  plot_maps Number of unique sites for measured: 785
+2026-11-17T17:31:38.254968Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-11-17T17:31:49.518499Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-11-17T17:31:51.039628Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-11-17T17:31:51.403540Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-11-17T17:31:52.229480Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-11-17T17:33:30.354836Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-11-17T17:33:30.512401Z INFO  plot_maps Number of unique sites for measured: 785
+2026-11-17T17:33:32.860052Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-11-17T17:33:46.878572Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-11-17T17:33:50.986107Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-11-17T17:33:51.235409Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-11-17T17:33:52.271465Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-11-17T17:34:25.434579Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-11-17T17:34:25.652917Z INFO  plot_maps Number of unique sites for measured: 785
+2026-11-17T17:34:27.445848Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-11-17T17:34:40.829390Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-11-17T17:34:42.804304Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-11-17T17:34:43.291924Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-11-17T17:34:44.410094Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-11-17T17:35:43.609557Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-11-17T17:35:43.849838Z INFO  plot_maps Number of unique sites for measured: 785
+2026-11-17T17:35:45.410466Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-11-17T17:35:57.780823Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-11-17T17:35:59.580914Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-11-17T17:35:59.992391Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-11-17T17:36:00.976997Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-11-17T17:39:49.978038Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-11-17T17:39:50.244407Z INFO  plot_maps Number of unique sites for measured: 785
+2026-11-17T17:39:51.990996Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-11-17T17:40:06.265955Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-11-17T17:40:08.462968Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-11-17T17:40:08.949014Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-11-17T17:40:09.969758Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-11-17T17:44:03.734760Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-11-17T17:44:03.856123Z INFO  plot_maps Number of unique sites for measured: 785
+2026-11-17T17:44:04.800373Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-11-17T17:44:15.562088Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-11-17T17:44:17.296979Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-11-17T17:44:17.635375Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-11-17T17:44:18.571804Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-11-17T17:45:37.077741Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-11-17T17:45:37.200421Z INFO  plot_maps Number of unique sites for measured: 785
+2026-11-17T17:45:38.372910Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-11-17T17:45:49.657595Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-11-17T17:45:51.278448Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-11-17T17:45:51.745643Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-11-17T17:45:52.667462Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-11-17T17:47:22.700826Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-11-17T17:47:22.822609Z INFO  plot_maps Number of unique sites for measured: 785
+2026-11-17T17:47:23.826658Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-11-17T17:47:33.800892Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-11-17T17:47:35.135824Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-11-17T17:47:35.389411Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-11-17T17:47:36.090484Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-11-17T17:48:27.617918Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-11-17T17:48:27.764763Z INFO  plot_maps Number of unique sites for measured: 785
+2026-11-17T17:48:30.079457Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-11-17T17:48:40.143094Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-11-17T17:48:42.664926Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-11-17T17:48:43.011197Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-11-17T17:48:43.693299Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-11-30T18:00:19.309885Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-11-30T18:00:19.459994Z INFO  plot_maps Number of unique sites for measured: 785
+2026-11-30T18:00:20.929477Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-11-30T18:00:30.867033Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-11-30T18:00:33.793182Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-11-30T18:00:34.147368Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-11-30T18:00:34.881789Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-11-30T18:05:28.165595Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-11-30T18:05:28.255817Z INFO  plot_maps Number of unique sites for measured: 785
+2026-11-30T18:05:29.049915Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-11-30T18:05:39.126885Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-11-30T18:05:40.475276Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-11-30T18:05:40.748528Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-11-30T18:05:41.418766Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-03T16:24:26.949152Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-03T16:24:27.050017Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-03T16:24:28.920124Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-03T16:24:38.435765Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-03T16:24:40.839724Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-03T16:24:41.082619Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-03T16:24:41.926069Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:05:04.819507Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:05:05.312995Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:05:09.701675Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:05:26.348488Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:05:31.427725Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:05:31.833794Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:05:33.056093Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:08:26.869217Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:08:27.200701Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:09:42.680133Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:09:42.916414Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:09:44.647238Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:10:05.284775Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:10:08.974274Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:10:09.825318Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:10:12.196872Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:11:08.488417Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:11:08.803673Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:11:10.414527Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:11:30.903747Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:11:33.213067Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:11:33.958694Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:11:36.237359Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:12:01.972869Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:12:02.357017Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:12:04.055569Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:12:32.923691Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:12:35.506336Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:12:36.048668Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:12:37.629393Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:13:12.160842Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:13:12.414351Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:13:14.044452Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:13:35.487850Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:13:37.576049Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:13:38.237576Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:13:39.773024Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:17:24.496549Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:17:24.749221Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:17:26.905092Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:19:17.905070Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:19:22.150299Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:19:23.255143Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:19:25.926277Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:20:05.365892Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:20:05.600412Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:20:07.729585Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:20:31.746653Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:20:35.125200Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:20:36.279917Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:20:39.097354Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:20:59.190995Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:20:59.529980Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:21:01.734224Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:21:25.898992Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:21:29.111522Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:21:29.746669Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:21:32.033372Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:22:00.713971Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:22:01.002473Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:22:03.234442Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:22:42.674123Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:22:46.344796Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:22:47.205909Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:22:48.931600Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:23:18.393640Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:23:18.626007Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:23:20.715065Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:23:45.559382Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:23:50.495522Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:23:51.512769Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:23:53.491974Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:24:07.991166Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:24:08.238012Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:24:10.402892Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:24:34.595132Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:24:37.300133Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:24:37.989611Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:24:39.673769Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:25:02.478556Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:25:02.868965Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:25:06.343277Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:26:40.142674Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:26:44.865728Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:26:45.931314Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:26:48.525295Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:28:08.558976Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:28:08.962667Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:28:12.297028Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:28:55.326346Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:29:00.298135Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:29:01.109851Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:29:03.789946Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:29:27.104280Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:29:27.354078Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:29:29.402681Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:29:53.102841Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:29:56.308884Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:29:57.280099Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:29:58.967638Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:30:22.632801Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:30:23.088760Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:30:26.447245Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:31:10.243838Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:31:15.100527Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:31:16.209179Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:31:18.101508Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:31:35.003603Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:31:35.257983Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:31:37.327284Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:32:01.470691Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:32:04.900772Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:32:05.935856Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:32:08.585443Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:32:29.377751Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:32:29.615494Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:32:31.747100Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:32:56.162653Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:32:59.754211Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:33:00.847414Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:33:03.983952Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:33:38.334320Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:33:38.564085Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:33:40.613684Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:34:04.540224Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:34:07.493772Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:34:08.362207Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:34:10.045626Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:34:54.994275Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:34:55.250853Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:34:57.353416Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:35:21.284852Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:35:24.466693Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:35:25.299024Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:35:27.892595Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:37:49.268614Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:37:49.603268Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:37:51.807712Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:38:15.624089Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:38:18.909055Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:38:19.564785Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:38:21.318174Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:40:34.199371Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:40:34.566940Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:40:36.586029Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:41:01.368986Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:41:06.214525Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:41:06.947544Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:41:09.608008Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:41:26.945131Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:41:27.200359Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:41:29.349478Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:41:52.875984Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:41:56.097970Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:41:56.645079Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:41:58.345317Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:42:28.396540Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:42:28.642434Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:42:30.681840Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:42:54.234266Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:42:57.326617Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:42:58.013049Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:42:59.733157Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
+2026-12-05T16:49:10.473083Z INFO  plot_maps Reading C:\Users\lwilker\Documents\GitHub\SWERVE\info\all\info.csv
+2026-12-05T16:49:10.793457Z INFO  plot_maps Number of unique sites for measured: 785
+2026-12-05T16:49:12.313632Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.png
+2026-12-05T16:49:33.130316Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\measured_locations.pdf
+2026-12-05T16:49:35.191203Z INFO  plot_maps Number of unique sites for calculated: 85
+2026-12-05T16:49:35.758185Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.png
+2026-12-05T16:49:37.309700Z INFO  plot_maps Writing C:\Users\lwilker\Documents\GitHub\SWERVE-data\data_processed\summary\map\calculated_locations.pdf
