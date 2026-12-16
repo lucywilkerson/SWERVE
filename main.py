@@ -12,7 +12,7 @@ read_only = False  # Only run site_read, do not generate plots or statistics.
 
 import os
 import utilrsw
-from swerve import cli, config, sids, site_read, site_plot, site_stats, site_stats_summary
+from swerve import cli, config, sids, site_read, site_plot, site_stats, site_stats_summary, update_info_extended
 #from swerve.plot import plot_maps, plot_stack
 
 CONFIG = config()
@@ -37,60 +37,33 @@ else:
 # Get actual site IDs to process and validate given ones.
 sids_only = sids(**info_kwargs, key=sids_only, add_event=True, logger=logger)
 
-# data = read_info_dict() # Read info dictionary from info.extended.json file.
-
-data = {}
 stats = {}
-rows = []
 for sid, event in sids_only:
-  data.setdefault(event, {})
   stats.setdefault(event, {})
 
   # Read and parse data or use cached data if found and reparse is False.
   if read_only:
     site_read(sid, event, data_types=data_types, logger=logger, reparse=reparse, add_errors=add_errors)
     continue
+  site_data = site_read(sid, event, data_types=data_types, logger=logger, reparse=reparse, add_errors=add_errors)
+
+  # Update info.extended file if errors are added and no exclusions are specified
+  if args['sites'] is None and add_errors and info_kwargs['exclude_errors'] is None:
+    update_info_extended([(sid, event)], {event: {sid: site_data}}, logger=logger, CONFIG=CONFIG)
+
+  # 
+  if CONFIG['event'][event].get('event_type', 'event') == 'annual':
+    logger.info(f"Skipping statistics and plots for annual data from '{sid}', {event}.")
   else:
-    data[event][sid] = site_read(sid, event, data_types=data_types, logger=logger, reparse=reparse, add_errors=add_errors)
+    # Add stats and metrics to site_data and return what was added.
+    stats[event][sid] = site_stats(sid, site_data, data_types=data_types, logger=logger)
+    utilrsw.print_dict(site_data, indent=4)
+    site_plot(sid, event, site_data, data_types=data_types, logger=logger, show_plots=show_plots)
 
-    if CONFIG['event'][event].get('event_type', 'event') == 'annual':
-      logger.info(f"Skipping statistics and plots for annual data from '{sid}', {event}.")
-      continue
-
-    # Add stats and metrics to data[event][sid] and return what was added.
-    stats[event][sid] = site_stats(sid, data[event][sid], data_types=data_types, logger=logger)
-
-    utilrsw.print_dict(data[event][sid], indent=4)
-
-    site_plot(sid, event, data[event][sid], data_types=data_types, logger=logger, show_plots=show_plots)
-
-    # Delete data, only keep errors if add_errors is True.
-    if add_errors:
-      data[event][sid] = {
-        data_type: {
-          data_class: {
-            data_source: {k: v for k, v in source_data.items() if k == 'automated_error'}
-            for data_source, source_data in data_sources.items()
-          }
-          for data_class, data_sources in data_classes.items()
-        }
-        for data_type, data_classes in data[event][sid].items()
-      }
-    else:
-      data[event][sid] = {}
+  del site_data
 
 # Generate summary if not read_only
 if not read_only:
-  if args['sites'] is None:
-    import utilrsw
-    if add_errors and info_kwargs['exclude_errors']==None:
-      # Update info.extended.csv and info.extended.json with automated errors
-      from swerve import update_info_extended
-      update_info_extended(sids_only, data, logger=logger, CONFIG=CONFIG)
-    if info_kwargs['exclude_errors'] == None and data_types is None:
-      # Write data from all sites to a single file.
-      utilrsw.write(CONFIG['files']['all'], data, logger=logger)
-
   if CONFIG['main_kwargs']['summary_table'] and len(events) == 1:
     event = next(iter(events))
     if CONFIG['event'][event].get('event_type', 'event') == 'annual':
