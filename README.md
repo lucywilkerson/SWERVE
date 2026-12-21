@@ -61,6 +61,18 @@ pip install -e .
 ```
 
 # Using
+To query available sources, events, data types, and data classes in SWERVE:
+```
+python list.py source
+python list.py event
+python list.py type
+python list.py class
+```
+To download pre-processed data from SWERVE locally (no SWERVE-data installation needed):
+```
+```
+
+# Processing
 
 See stdout for files read and written.
 
