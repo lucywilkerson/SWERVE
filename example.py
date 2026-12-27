@@ -16,17 +16,26 @@ local_dir = "example_data" # Replace with name of local directory to save downlo
 import csv
 import io
 from urllib.request import Request, urlopen
-import argparse
 
-# Parse command line arguments for source, event, class, and type
-parser = argparse.ArgumentParser(description="Download processed SWERVE data.")
-parser.add_argument("--source", help="Data source, e.g. NERC. For list of data sources, use 'python list.py source'")
-parser.add_argument("--event", help="Event date, e.g. 2015-03-17. For list of events, use 'python list.py event'")
-parser.add_argument("--class", dest="data_class", help="Data class, e.g. measured. For list of data classes, use 'python list.py class'")
-parser.add_argument("--type", dest="data_type", help="Data type, e.g. GIC. For list of data types, use 'python list.py type'")
-args = parser.parse_args()
+def _cli():
+    import argparse
+    # Parse command line arguments for source, event, class, and type
+    parser = argparse.ArgumentParser(description="Download processed SWERVE data.")
+    parser.add_argument("--source", help="Data source, e.g. NERC. For list of data sources, use 'python list.py source'")
+    parser.add_argument("--event", help="Event date, e.g. 2015-03-17. For list of events, use 'python list.py event'")
+    parser.add_argument("--class", dest="data_class", help="Data class, e.g. measured. For list of data classes, use 'python list.py class'")
+    parser.add_argument("--type", dest="data_type", help="Data type, e.g. GIC. For list of data types, use 'python list.py type'")
+    args = parser.parse_args() 
+    return args
+
+def get_data(source=None, event=None, data_class=None, data_type=None, update=False):
+    # Download data for the specified source, event, class, and type
+    # If data has already been downloaded locally, skip downloading unless update is True
+    
+    return
 
 # Read GitHub listing, look for processed data with specified source, event, class, or type
+args = _cli()
 # Open info.csv from the GitHub repository and read its contents
 info_url = (
         "https://api.github.com/repos/lucywilkerson/SWERVE/"
@@ -65,7 +74,8 @@ for row in rows:
     path = f"data_processed/{row['event']}/sites/{site}/data/{filename}"
     paths[path] = row
 if not paths:
-    parser.exit(1, "No matching data found in info.csv.\n")
+    print("No matching data found in info.csv.\n")
+    exit(1)
 
 
 # Download and read processed files into pandas DataFrames
