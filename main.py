@@ -23,7 +23,7 @@ events = CONFIG['event']
 # Ensure info file exists
 info_file = CONFIG['files']['info']
 if not os.path.exists(info_file):
-  from info import info
+  from swerve.info import info
   info(reparse_info=True, reparse_events=True)
 
 args = cli('main.py')
