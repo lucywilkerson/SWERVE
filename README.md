@@ -68,11 +68,11 @@ python list.py event
 python list.py type
 python list.py class
 ```
-To download pre-processed data from SWERVE locally (no SWERVE-data installation needed), use code similar to example.py. Example usage to download all processed files for source 'AlvesRibeiro':
+To download pre-processed data from SWERVE locally (no SWERVE-data installation needed), use get.py. Example usage to download all processed files for source 'TVA', event '2024-05-10', data type 'GIC', and data class 'measured':
 ```
-python example.py --source AlvesRibeiro
+python get.py --source TVA --event 2024-05-10 --type GIC --class measured
 ```
-Can also specify event, type (data type), and class (data class) in command line argument.
+Can specify any combination of source, event, class, and type.
 
 # Processing
 
