@@ -57,7 +57,7 @@ def add_symbols(ax, df, transform, markersize, add_key=False):
         }
 
     plotted_symbols = {}
-    site_counts = {}
+    site_ids = {}
     for row in df.itertuples():
         # Select the symbol
         data_key = (row.data_type, row.data_class)
@@ -76,7 +76,7 @@ def add_symbols(ax, df, transform, markersize, add_key=False):
                         == ('INTERMAGNET', 'measured')
                         else f'{row.data_type}')
         plotted_symbols.setdefault(legend_label, symbol)
-        site_counts[legend_label] = site_counts.get(legend_label, 0) + 1
+        site_ids.setdefault(legend_label, set()).add(row.site_id)
 
         ax.plot(row.geo_lon, row.geo_lat,
                 mfc=face, marker=marker, color=color,
@@ -88,7 +88,7 @@ def add_symbols(ax, df, transform, markersize, add_key=False):
         legend_elements = [
             mlines.Line2D([], [], color=color, marker=marker,
                           markerfacecolor=face, markeredgecolor=color,
-                          linestyle='None', label=f'{label} ({site_counts[label]} sites)')
+                          linestyle='None', label=f'{label} ({len(site_ids[label])} sites)')
             for label, (marker, color, face) in plotted_symbols.items()
         ]
         ax.legend(handles=legend_elements, loc='lower left', ncol=4,
@@ -173,14 +173,14 @@ def location_map(info_df, extent, markersize, out_dir, out_name, add_key=False, 
   else:
     ax.set_extent(extent, crs=crs)
   if inset:
-    inset_ax_us = ax.inset_axes([0, 0, 0.30, 0.38],
+    inset_ax_us = ax.inset_axes([0.005, 0.005, 0.30, 0.38],
                              projection=projection)
     inset_ax_us.set_extent([-130, -63, 17, 57], crs=crs)
     inset_ax_us.set_anchor('SW')
     add_features(inset_ax_us, state=state)
     add_symbols(inset_ax_us, info_df, transform, markersize)
 
-    inset_ax_eu = ax.inset_axes([0.62, 0.75, 0.25, 0.25],
+    inset_ax_eu = ax.inset_axes([0.664, 0.745, 0.25, 0.25],
                              projection=projection)
     inset_ax_eu.set_extent([-13, 33, 35, 57], crs=crs)
     inset_ax_eu.set_anchor('NW')
