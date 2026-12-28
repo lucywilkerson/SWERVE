@@ -186,7 +186,7 @@ def site_read(sid, event, data_types=None, reparse=False, start=None, stop=None,
         else:
           logger.info(f"    {resample_msg}")
 
-        labels = orig['labels']
+        labels = list(orig['labels'])
         if data_type == 'B':
           # Add column with horizontal magnitude
           h = data_mod[:,0]**2 + data_mod[:,1]**2
