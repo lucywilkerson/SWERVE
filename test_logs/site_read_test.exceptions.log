@@ -50,3 +50,80 @@ Traceback (most recent call last):
     raise ValueError(f"Unrecognized datetime format: {value!r}")
 ValueError: Unrecognized datetime format: 'date'
 
+[2026-10-20T21:43:37.355114Z] Uncaught exception
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\site_read_test.py", line 451, in <module>
+    test_Hubert_DMM_measured()
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\site_read_test.py", line 178, in test_Hubert_DMM_measured
+    read_data = _site_read_orig(sid, data_type, data_class, data_source, event, logger)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\read\orig_readers.py", line 989, in _site_read_orig
+    elif CONFIG['event'].get(str(event), {}).get('event_type') == 'annual':
+         ~~~~~~^^^^^^^^^
+KeyError: 'event'
+
+[2026-11-12T18:51:09.246500Z] Uncaught exception
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\site_read_test.py", line 467, in <module>
+    test_Hubert_DMM_measured()
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\site_read_test.py", line 178, in test_Hubert_DMM_measured
+    read_data = _site_read_orig(sid, data_type, data_class, data_source, event, logger)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\read\orig_readers.py", line 998, in _site_read_orig
+    elif CONFIG['event'].get(str(event), {}).get('event_type') == 'annual':
+         ~~~~~~^^^^^^^^^
+KeyError: 'event'
+
+[2026-11-12T19:03:03.202426Z] Uncaught exception
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\site_read_test.py", line 469, in <module>
+    test_Hughes_GIC_measured()
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\site_read_test.py", line 200, in test_Hughes_GIC_measured
+    assert read_start_time == raw_start_time
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+[2026-11-12T19:34:49.946313Z] Uncaught exception
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\site_read_test.py", line 471, in <module>
+    test_MAGE_B_calculated()
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\site_read_test.py", line 217, in test_MAGE_B_calculated
+    assert read_start_data == raw_start_data
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: operands could not be broadcast together with shapes (3,) (4,) 
+
+[2026-11-12T20:00:58.042187Z] Uncaught exception
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\site_read_test.py", line 504, in <module>
+    test_SWUG_B_measured()
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\site_read_test.py", line 364, in test_SWUG_B_measured
+    read_data = _site_read_orig(sid, data_type, data_class, data_source, event, logger)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\read\orig_readers.py", line 1061, in _site_read_orig
+    time.append(parse_datetime(f'{row[0]} {row[1]}'))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\util\parse_datetime.py", line 27, in parse_datetime
+    raise ValueError(f"Unrecognized datetime format: {value!r}")
+ValueError: Unrecognized datetime format: '2024/05/08 04:01:06 14.88'
+
+[2026-11-12T20:02:48.675505Z] Uncaught exception
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\site_read_test.py", line 504, in <module>
+    test_SWUG_B_measured()
+  File "C:\Users\lwilker\Documents\GitHub\SWERVE\swerve\site_read_test.py", line 371, in test_SWUG_B_measured
+    assert numpy.array_equal(read_start_data, raw_start_data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
