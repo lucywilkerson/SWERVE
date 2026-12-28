@@ -13,6 +13,34 @@ from urllib.request import Request, urlopen
 
 local_dir = "example_data" # Replace with name of local directory to save downloaded SWERVE files
 
+def _print_data_df(data_df):
+    if len(data_df) <= 15:
+        print(data_df.to_string())
+    else:
+        valid_positions = range(len(data_df))
+        if "modified" in data_df.columns:
+            valid_positions = (
+                data_df["modified"].notna().any(axis=1).to_numpy().nonzero()[0].tolist()
+            )
+            if not valid_positions:
+                valid_positions = range(len(data_df))
+        middle_start = max(0, len(valid_positions) // 2 - 2)
+        middle = set(valid_positions[middle_start:middle_start + 5])
+        positions = sorted(set(range(5)) | middle | set(range(len(data_df) - 5, len(data_df))))
+        preview = data_df.iloc[positions]
+        lines = preview.to_string().splitlines()
+        header_count = len(lines) - len(preview)
+        output = lines[:header_count]
+        previous = -1
+        for position, line in zip(positions, lines[header_count:]):
+            if position > previous + 1 and not (position in middle and previous in middle):
+                output.append("...")
+            output.append(line)
+            previous = position
+        print("\n".join(output))
+    print(f"\n[{len(data_df)} rows x {len(data_df.columns)} columns]")
+
+
 def get_data(source=None, event=None, data_class=None, data_type=None, df=False, update=False):
     # Download data for the specified source, event, class, and type
     # If data has already been downloaded locally, skip downloading unless update is True
@@ -41,10 +69,22 @@ def get_data(source=None, event=None, data_class=None, data_type=None, df=False,
         source_data = data[paths[path]["data_source"]]
         original = source_data["original"]
         modified = source_data["modified"]
+        original_labels = list(original["labels"])
+        if (
+            paths[path]["data_type"] == "B"
+            and original["data"].shape[1] == 3
+            and len(original_labels) == 4
+            and original_labels[-1] == "B_H"
+        ):
+            print(
+                f"{path}: ignoring the extra B_H label in original "
+                "three-column data from a legacy cache."
+            )
+            original_labels = original_labels[:3]
         df_original = pd.DataFrame(
             original["data"],
             index=pd.to_datetime(original["time"]),
-            columns=original["labels"],
+            columns=original_labels,
         )
         df_modified = pd.DataFrame(
             modified["data"],
@@ -121,7 +161,7 @@ def get_data(source=None, event=None, data_class=None, data_type=None, df=False,
                 f"{metadata['data_source']}/{metadata['data_type']}/"
                 f"{metadata['data_class']}"
             )
-            print(data_df)
+            _print_data_df(data_df)
             
     return data
 
