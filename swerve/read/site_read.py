@@ -176,7 +176,7 @@ def site_read(sid, event, data_types=None, reparse=False, start=None, stop=None,
           else:
             site_info[data_type][data_class][data_source]['automated_error'] = None
             #TODO: filter for B, DMM data?
-        if data_type == 'B' and data_class == 'measured':
+        if (data_type == 'B' or data_type == 'DMM') and data_class == 'measured':
             logger.info(f'    Remove baseline then {resample_msg}')
             for i in range(3):
               # TODO: Get IGRF value instead of using first value?
