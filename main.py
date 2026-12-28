@@ -13,7 +13,6 @@ read_only = False  # Only run site_read, do not generate plots or statistics.
 import os
 import utilrsw
 from swerve import cli, config, sids, site_read, site_plot, site_stats, site_stats_summary, update_info_extended
-#from swerve.plot import plot_maps, plot_stack
 
 CONFIG = config()
 logger = CONFIG['logger'](**CONFIG['logger_kwargs'])
@@ -24,8 +23,8 @@ events = CONFIG['event']
 # Ensure info file exists
 info_file = CONFIG['files']['info']
 if not os.path.exists(info_file):
-  import runpy
-  runpy.run_path(os.path.join(os.path.dirname(__file__), 'info.py'), run_name='__main__')
+  from info import info
+  info(reparse_info=True, reparse_events=True)
 
 args = cli('main.py')
 if args['sites'] is None:

@@ -3,21 +3,11 @@ import json
 import pandas as pd
 import numpy as np
 
-from swerve import config, subset, infodf2dict
+from swerve import config, infodf2dict
 
 reparse_events = False # If true, rewrites events_dict.json before writing info.extended.csv and info.extended.json
 reparse_info = True # If true, rewrites info.csv before writing info.extended.csv and info.extended.json
 
-CONFIG = config()
-# Delete existing info.csv and/or events_dict.json if reparse
-if reparse_info:
-   if os.path.exists(CONFIG['files']['info']):
-       os.remove(CONFIG['files']['info'])
-if reparse_events:
-   if os.path.exists(CONFIG['files']['events_dict']):
-       os.remove(CONFIG['files']['events_dict'])
-   CONFIG = config()
-logger = CONFIG['logger'](**CONFIG['logger_kwargs'])
 
 """
 Write info/info.extended.csv with additional columns from info/info.csv:
@@ -37,8 +27,49 @@ Write info/info.json, which is a dict with keys of site_id and values of
 a dict with all measured and calculated data for that site.
 """
 
+def info(reparse_info=True, reparse_events=True):
+  CONFIG = config()
+  # Delete existing info.csv and/or events_dict.json if reparse
+  if reparse_info:
+    if os.path.exists(CONFIG['files']['info']):
+      os.remove(CONFIG['files']['info'])
+  if reparse_events:
+    if os.path.exists(CONFIG['files']['events_dict']):
+      os.remove(CONFIG['files']['events_dict'])
+    CONFIG = config()
+  logger = CONFIG['logger'](**CONFIG['logger_kwargs'])
+
+  # Write info.csv if doesn't exist
+  if not os.path.exists(CONFIG['files']['info']):
+    from swerve import write_info_csv
+    write_info_csv()
+
+  # Read info.csv
+  logger.info(f"Reading {CONFIG['files']['info']}")
+  info_df = pd.read_csv(CONFIG['files']['info'], dtype={'site_id': str, 'event': str})
+
+  _add_beta(info_df, CONFIG['files']['beta'], logger, beta_site='OTT')
+  _add_geomag(info_df, CONFIG['event'], logger)
+  _add_sim_site(info_df, CONFIG['dirs']['data'], logger, update_csv=False)
+  _add_voltage(info_df, CONFIG['files']['shape']['transmission_lines'], logger)
+  info_df = _add_power_pool(info_df, CONFIG['files']['nerc_gdf'], logger)
+  #TODO: skip add_power_pool for sites outside US - no power pool info
+  _find_duplicates(info_df, CONFIG)
+
+  out_fname = CONFIG['files']['info_extended']
+  info_df.to_csv(out_fname, index=False)
+  logger.info(f"Wrote {out_fname}")
+
+
+  logger.info(f"Preparing {CONFIG['files']['info_extended_json']}")
+  info_dict = infodf2dict(info_df, logger)
+
+  logger.info(f"Writing {CONFIG['files']['info_extended_json']}")
+  with open(CONFIG['files']['info_extended_json'], 'w') as f:
+    json.dump(info_dict, f, indent=2)
+
 # Code for interpolated beta and log10 beta
-def add_beta(info_df, beta_fname, beta_site='OTT'):
+def _add_beta(info_df, beta_fname, logger, beta_site='OTT'):
 
   from scipy.io import loadmat
   from scipy.interpolate import LinearNDInterpolator
@@ -89,7 +120,7 @@ def add_beta(info_df, beta_fname, beta_site='OTT'):
       logger.warning(f"    Warning: Could not interpolate beta for site {row['site_id']} at ({row['geo_lat']},{row['geo_lon']})")
 
 # Code for geomag coords and alpha
-def add_geomag(info_df, events):
+def _add_geomag(info_df, events, logger):
   from spacepy.time import Ticktock
   import spacepy.coordinates as coord
   
@@ -125,7 +156,7 @@ def add_geomag(info_df, events):
   info_df['alpha'] = alpha
 
 # Code for Bor simulation sites
-def add_sim_site(info_df, data_dir, update_csv=False):
+def _add_sim_site(info_df, data_dir, logger, update_csv=False):
 
   """
   Reads data_original/bor/<event>/gic under data_dir for events in info_df.
@@ -288,7 +319,7 @@ def add_sim_site(info_df, data_dir, update_csv=False):
   add_nearest_sim_site(info_df, output_df)
 
 # Code for power pool and US region
-def add_power_pool(info_df, geojson_file):
+def _add_power_pool(info_df, geojson_file, logger):
 
   import matplotlib.pyplot as plt
   from matplotlib.collections import LineCollection
@@ -353,7 +384,7 @@ def add_power_pool(info_df, geojson_file):
   return info_df
 
 # Code for nearest voltage
-def add_voltage(info_df, transmission_fname):
+def _add_voltage(info_df, transmission_fname, logger):
 
   import matplotlib.pyplot as plt
   from matplotlib.collections import LineCollection
@@ -705,38 +736,13 @@ def add_voltage(info_df, transmission_fname):
       # Optional plot the data for TVA and NERC on the same plot
       plot(tl_gdf_subset, device_gdf, device_to_lines, extent=[-125, -67, 25.5, 49.5])
 
-def find_duplicates(info_df):
+def _find_duplicates(info_df, CONFIG):
   # Removing NERC sites that are TVA duplicates
   if info_df['data_source'].isin(['TVA']).any() and info_df['data_source'].isin(['NERC']).any():
     for i, sid in enumerate(info_df['site_id']):
       if info_df['data_source'].iloc[i] == 'NERC' and 'sid_duplicates' in CONFIG and sid in CONFIG['sid_duplicates']:
         info_df['manual_error'].iloc[i] = f"x Duplicate of TVA site '{CONFIG['sid_duplicates'][sid]}'"
 
-# Write info.csv if doesn't exist
-if not os.path.exists(CONFIG['files']['info']):
-  from swerve import write_info_csv
-  write_info_csv()
 
-# Read info.csv
-logger.info(f"Reading {CONFIG['files']['info']}")
-info_df = pd.read_csv(CONFIG['files']['info'], dtype={'site_id': str, 'event': str})
-
-add_beta(info_df, CONFIG['files']['beta'], beta_site='OTT')
-add_geomag(info_df, CONFIG['event'])
-add_sim_site(info_df, CONFIG['dirs']['data'], update_csv=False)
-add_voltage(info_df, CONFIG['files']['shape']['transmission_lines'])
-info_df = add_power_pool(info_df, CONFIG['files']['nerc_gdf'])
-#TODO: skip add_power_pool for sites outside US - no power pool info
-find_duplicates(info_df)
-
-out_fname = CONFIG['files']['info_extended']
-info_df.to_csv(out_fname, index=False)
-logger.info(f"Wrote {out_fname}")
-
-
-logger.info(f"Preparing {CONFIG['files']['info_extended_json']}")
-info_dict = infodf2dict(info_df, logger)
-
-logger.info(f"Writing {CONFIG['files']['info_extended_json']}")
-with open(CONFIG['files']['info_extended_json'], 'w') as f:
-  json.dump(info_dict, f, indent=2)
+if __name__ == "__main__":
+  info(reparse_info=reparse_info, reparse_events=reparse_events)
